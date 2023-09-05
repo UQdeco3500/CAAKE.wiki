@@ -3,7 +3,7 @@
 # Slides
 This page contains the slides used for our Proposal presentation - including information on our domain, audience, design opportunities and plan of work.
 
-_[Back to documentation](https://github.com/jgapusan/CAAKE/wiki/Documentation)_
+_[Back To Home](https://github.com/jgapusan/CAAKE/wiki)_
 
 ![image](https://github.com/jgapusan/CAAKE/assets/110016922/b167a527-e560-4aea-b986-3f8a5650c807)
 ![image](https://github.com/jgapusan/CAAKE/assets/110016922/4b9231e7-c930-4d0c-a66d-70be632a44e0)
