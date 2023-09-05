@@ -1,4 +1,9 @@
-# 
+# Design Process
+
+## [Design Process Overview](https://github.com/jgapusan/CAAKE/wiki/Design-Process-Overview)
+
+## [Ethical Considerations](https://github.com/jgapusan/CAAKE/wiki/Ethical-Considerations)
+This page contains information on the ethical considerations of the project - including risks, implications and impacts of the work conducted.
 
 # State of the Project
 
@@ -7,4 +12,7 @@ This page contains the slides used for our Proposal presentation - including inf
 
 
 ## [Stand-Up One](https://github.com/jgapusan/CAAKE/wiki/Stand%E2%80%90Up-One)
-This page contains information on the state of the project as of this point in the project - including information on key outcomes and actions items.
+This page contains information on the state of the project as of Week 9 - including information on key outcomes and actions items.
+
+## [Stand-Up Two](https://github.com/jgapusan/CAAKE/wiki/Stand%E2%80%90Up-Two)
+This page contains information on the state of the project as of Week 11 - including information on key outcomes and actions items.
