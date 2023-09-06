@@ -4,6 +4,5 @@ _Temporary brief to understand what's required_
 
 <img width="300" alt="Screenshot 2023-09-07 at 9 16 08 am" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/f5ffd80a-d627-4079-867a-edad01cc85b4">
 
-# [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Research)
+# [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
 This page contains information of the user interviews conducted throughout the project - included the raw data as well as analysis and evaluations.
- 
