@@ -1,1 +1,0 @@
-_[Back To Design Process Overview](https://github.com/UQdeco3500/CAAKE/wiki/Design-Process-Overview)_
