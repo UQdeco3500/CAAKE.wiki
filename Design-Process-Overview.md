@@ -1,4 +1,4 @@
-_[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
+_[Back to Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
 _Temporary brief to understand what's required_
 
