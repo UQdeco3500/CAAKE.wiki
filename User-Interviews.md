@@ -83,3 +83,43 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 10. Doesn't want to change anything
 
 #### Interviewee Four
+1. Every two weeks via call, almost everyday via text
+
+2. Text and voice call
+
+3. They [parents] initiate more
+
+4. Nope
+
+5. Not having the right time to call (time difference), busy with our own things, not making them as a priority to tell stories to
+
+6. Yes (3hrs)
+
+7. Becoming less dependent to them, and not sharing daily things. Only the milestones
+
+8. Whatsapp / Facetime and sometimes Instagram
+
+9. Poor connection [wifi]
+
+10. Something that can help me feel satisfied when calling them, not just talking or seeing each other.
+
+#### Interviewee Five
+1. Once a week
+
+2. FaceTime or voice call
+
+3. My parents usually start FaceTiming me
+
+4. No, not really
+
+5. It's difficult to keep up with how they are doing and if something happens to them or to me, it would be hard to inform each other.
+
+6. Yes, my mom lives in Italy so I can only talk with her after 4pm on the weekends.
+
+7. Sometimes difficult to tell what they are actually feeling or thinking about. (It's hard to detect their emotion with distance).
+
+8. FaceTime
+
+9. It significantly reduces the battery of my phone so i need a charger when I FaceTime with them.
+
+10. Not reducing the battery and easily communicating without full internet.
