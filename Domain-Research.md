@@ -1,3 +1,5 @@
+This page contains information on the desk research conducted within the domain and problem space. 
+
 _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
 
 # Preliminary Research
