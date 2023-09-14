@@ -1,5 +1,85 @@
-This page contains all data from user interviews conducted, as well as a synthesis of evaluations and analysis of the research.
+This page contains all data from user interviews conducted, as well as a synthesis of evaluations and analysis of the research. For the purpose of clarity, the two main user groups interviewed were students and parents.
 
 _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
 
-# Preliminary Research
+# Preliminary Interviews
+## Students
+### Interview Questions
+1. How often do you communicate with your parents?
+
+2. What's the most common form of communication (video call, text, voice call)?
+
+3. Do they initiate conversations more or do you?
+
+4. Are there any other ways you spend time with them apart from just talking? (movie watch parties, online games etc)
+
+5. What are some difficulties when connecting with your parents since moving?
+
+6. Is the time difference a problem?
+
+7. How has the distance affected your relationship with your parents?
+
+8. What platforms/applications do you use to communicate with them?
+
+9. What are some limitations of the technology/ways that you currently communicate with them?
+
+10. What are some things you wish technology could help you do to solve those limitations?
+
+### Results
+
+#### Interviewee One
+1. I mostly call my parents almost everyday since I am closest to my mom. But, when I am busy, I don't call her that much. Maybe once per one or two weeks, I think. 
+
+2. We mostly talk on the phone since I think it is easier to talk and sometimes video call maybe, but it doesn't happen a lot. Because, when we are texting, the conversation usually doesn't last long. 
+
+3. Usually my mom initiates the conversation through texting, but it is usually me who starts calling her after I finish for the day, like after work or class
+
+5. I would say the main difficulty is difference in daily routine. Sometimes our conversation got interrupted by something that we were doing when we were talking. Internet connection can be an issue as well which results in multiple attempts of reconnecting, which interrupts our conversation in an annoying way. 
+
+6. Time difference is also one of the difficulties as well, but it is not that annoying. Because there is only 3 hours difference and it is usually easy to find a time to talk. 
+
+7. Being in Australia has made my relationship with my parents closer than before, maybe it is because I have been in Australia for almost 4 years and it feels kinda weird because I lived with them before I came here, so it feels like there is something missing Technology 
+
+8. We usually use social media like Whatsapp to communicate because it is one of the mostly used social media back in my country. 
+
+9. As I mentioned before, internet connection has to be good and stable, otherwise, it is super annoying when the voice is laggy or maybe the connection got cut 
+
+10. Honestly speaking, I think most issues can be solved if the internet connection back in my country is more stable.
+
+#### Interviewee Two 
+1. Once a week
+
+2. Usually video call
+
+3. I would wait for them to call, and call them back later the same day
+
+4. No
+
+5. Wifi connection ig 
+
+6. No time difference is only 2 houres so its not that bad since I stay up later than them, eg even if i call at 10pm aus, theyll still be awake
+
+7. Actually, the distance made the relationship better but whenever I see them physically we fight a lot
+
+8. Whatsapp
+
+9. Wifi connection
+
+10. Uhh nah tech is the problem
+
+#### Interviewee Three
+1. Once per week or so
+
+2. We usually video call
+
+3. They are usually the one to start the convo
+
+4. Right now [traditional communication] is the only way we spend time together
+
+5. I'm pretty bad at doing small talks, either I lose interest in talking very soon or I don't find anything worth talking about. I can clearly tell we are not as close as we used to be.
+
+8. WeChat
+
+10. Doesn't want to change anything
+
+#### Interviewee Four
