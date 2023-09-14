@@ -123,3 +123,24 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 9. It significantly reduces the battery of my phone so i need a charger when I FaceTime with them.
 
 10. Not reducing the battery and easily communicating without full internet.
+
+#### Interviewee Six
+1. Contact every day from time to time (once every three days)
+
+2. Voice and video text every day 
+
+3. Most of them (parents) initiate conversations actively, but they also initiate
+
+4. Infrequently plays games
+
+5. Nothing at all, but feel that self-care is tiring
+
+6. Normally, there is no problem with the two-hour time differences. Although the time is different, it is familiar enough with their parents that you don't need to take care 
+
+7. Distance doesn't affect love but parents worry
+
+8. Wechat and phone, send messages in time
+
+9. The image is not vivid enough, the sense are not good enough, and through the screen, you will feel powerless
+
+10. Meet frequently, transfer money, buy gifts, video chat, give advice, comfort emotions
