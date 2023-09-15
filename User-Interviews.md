@@ -165,3 +165,108 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 9. Probably being able to see what they are seeing most of the time and being able to help them like as if im practically there with them. Cause due to the limitations of the camera, i'm only able to see a fraction of what they are able to see and doesn't provide me the full view of what they are seeing most of the time
 
 10. Being able to help do things like I'm physically there with them so I don't have to talk through them on how to solve a certain problem as it will sometimes lead to confusion and cause them to stress too much on it
+
+## Parents
+### Interview Questions
+1. How often do you communicate with your child/children?
+
+2. What's the most common form of communication (video call, text, voice call)?
+
+3. Do they initiate conversations more or do you?
+
+4. Are there any other ways you spend time with them apart from just talking? (movie watch parties, online games etc)
+
+5. What are some difficulties when connecting with your child/children since moving?
+
+6. Is the time difference a problem?
+
+7. How has the distance affected your relationship with your child/children?
+
+8. What platforms/applications do you use to communicate with them?
+
+9. What are some limitations of the technology/ways that you currently communicate with them?
+
+10. What are some things you wish technology could help you do to solve those limitations?
+
+### Results
+#### Interviewee One
+1. I communicate with my daughter everyday making sure to keep the lines of communication open and maintain a strong connection.
+
+2. Video call
+
+3. It's actually a good mix – both my daughter and I initiate conversations. We have an open and comfortable dynamic where communication flows naturally from both sides.
+
+4. Absolutely, we find various ways to spend quality time together beyond just talking.  We love to dance, we share Tiktok and Youtube videos together. She loves to edit my photos and videos. We pray the rosary together. Watch movies. Sometimes play those games on messenger.
+
+5. While I'm proud of her growth, there are moments when I wish I could be physically closer to provide support during challenging times or important decisions she faces in life.
+
+6. The time difference has never been a problem for us. We've managed to maintain our communication and connection effectively regardless of the time zones.
+
+7. The distance has introduced some changes to our relationship. While it's brought its share of challenges, like missing out on daily interactions, for example there might be times when I miss her calls or chats due to being in a meeting at work. On the other hand, I'd absolutely love to chat with her, but she's often at school and quite busy during those hours. It has also encouraged us to communicate more intentionally. We've learned to value the moments we do have and make the most of our time together, whether it's in person or through technology.
+
+8. We primarily use messaging apps like WhatsApp and video calling platforms such as FB Messenger.
+
+9. While technology helps us stay connected, there are a few limitations. Sometimes, video calls might have connectivity issues or poor quality, making it harder to have meaningful conversations. Additionally, text messages or chats might lack the depth and nuances of in-person communication. Despite these limitations, we make the most of the tools available to us.
+
+10.  I wish technology could provide more consistent and higher-quality video calls, mimicking the feeling of being physically present. It would also be great if there were ways to convey emotions and nonverbal cues more effectively through text or chat, to make our virtual conversations even more meaningful.
+
+#### Interviewee Two
+1. I try to communicate with my child regularly at least a few times a week just a check in on how their studies going abroad or if they need anything.
+
+2. We do text, voice call and video call but the most common is probably voice call.
+
+3. I mostly initiate conversations because there are times where they have a lot of assignments or they are busy with work which i understand that's why i take initiative.
+
+4. no just recommending movies or catching up with how they are socially sometimes
+
+5. probably timezone and sometimes them not having a lot of time to be able to talk
+
+6. yes, even if it's just a couple of hours it makes a big difference
+
+7. probably less time to do activities together but i understand that they are focusing on their studies and social life.
+
+8. messenger, instagram and whatsapp
+
+9. poor internet connection and my battery gets drained a lot when i video call with my child. Also, maybe a way to feel more connected with them when they are busy.
+
+10. better internet connection and a system to remind them to maybe talk to me without me having to spam them.
+
+#### Interviewee Three
+1. Almost every day, cause I want to know their daily life, and make sure every day is safe, not special problem occur.
+
+2. Text of course.
+
+3. I think it's mutual, sometimes she reaches out to me, sometimes I reach out to her. And not particularly counting each conversation, but the chats are back and forth.
+
+4. Not really. Since I don't play many games either, and I often go to watch movies or TV shows through my home TV, I don't really know how to implement the sharing feature, and I think everyone needs their own personal time, and mobile chatting is more than enough for the usual frequency of chatting.
+
+5. Time differences, and habits, I guess. Since I don't live at the same time, I don't know what her daily routine is like. Sometimes it takes a long time before she messages me back.
+
+6. There's only a two-hour difference between China and here, but sometimes it's eight in the morning in Australia and it's still six in the morning in China. It would be too early and I'd still be awake when she approached me.
+
+7. Sometimes there is a sense of powerlessness when you can't be there for important moments. Also, I would worry if she would be in danger in a foreign country or if she had a problem I would be afraid that she wouldn't be able to solve the problem.
+
+8. Wechat, phone call.
+
+9. Sometimes there is a delay in calls or videos when the network is bad.
+
+10. A software that doesn't have to take network latency into account and is able to be able to get a real feel for my daughter's daily life through the software.
+
+Interviewee Four
+1. As often as possible, maybe around once per day or 3 days maximum
+
+2. Both chatting and voice call
+
+3. For texting, I am the one who usually initiates For voice call, mostly my son initiate the conversation
+
+4. By visiting my son at least once a year in Australia
+
+5. Time difference and being too busy with personal business
+
+7. It makes me miss my son more and more concerned about him
+
+8. Smartphone app, such as whatsapp video and audio call
+
+9. There has been lack of physical touch
+
+10. I can't say for sure because I am not quite sure about the existing technology. Maybe faster plane so I can come to Australia faster haha 
