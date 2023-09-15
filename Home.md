@@ -4,7 +4,7 @@
 This page contains a synthesis of all the design work carried out to complete this project. This includes promotional material, links to the prototype, and an overall summary of the process to produce it.
 
 ## [Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)
-This page contains all work completed towards the project.
+This page contains a directory to all work completed towards the project.
 
 ## [Ethical Considerations](https://github.com/UQdeco3500/CAAKE/wiki/Ethical-Considerations)
 This page contains information on the ethical considerations of the project - including risks, implications and impacts of the work conducted.
