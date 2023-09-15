@@ -144,3 +144,24 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 9. The image is not vivid enough, the sense are not good enough, and through the screen, you will feel powerless
 
 10. Meet frequently, transfer money, buy gifts, video chat, give advice, comfort emotions
+
+#### Interviewee Seven
+1. Usually when there's something important to talk about or to let them know if im going somewhere or coming back froem somewhere (e.g. work)
+
+2. All of the above xD but it usually depends like if I'm at home, I'll sometimes video call and voice call, and if I'm at work or uni, I will usually text instead.
+
+3. It depends, if it's my mom then we both usually will initiate conversations. basically goes back and forth until one of us has to go. if it's my dad then usually ill be the one to initiate conversations cause my dad doesn't really talk as much as my mom.
+
+4. Nah, pretty much only just video call or voice call since my parents aren't that tech savvy but they know enough tech knowledge to operate them
+
+5. Nah, phones been the go to for me and my parents
+
+6. Nope not really a problem as we're only just 2 hours in time difference
+
+7. Not much, pretty much been the same even if i was back home with them. guess it was because we were able to keep in contact with video calls, voice calls and text
+
+8. WhatsApp for video, voice and text messaging. Sometimes I call them using the normal phone line in case there isnt any wifi to use WhatsApp
+
+9. Probably being able to see what they are seeing most of the time and being able to help them like as if im practically there with them. Cause due to the limitations of the camera, i'm only able to see a fraction of what they are able to see and doesn't provide me the full view of what they are seeing most of the time
+
+10. Being able to help do things like I'm physically there with them so I don't have to talk through them on how to solve a certain problem as it will sometimes lead to confusion and cause them to stress too much on it
