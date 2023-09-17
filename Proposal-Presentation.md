@@ -3,6 +3,8 @@ This page contains the slides used for our Proposal presentation - including inf
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
+[PDF of Proposal Presentation](CAAKE_DesignProposal.pdf)
+
 # Script
 ### Slide One
 Hello everyone! We’re team CAAKE which is me, abi, sam, cindy and jolo. As you can see here, we all have our own individual strengths that range from design, prototyping and technical abilities. We also come from different backgrounds and we all have family and friends who live abroad that we don’t get to interact with face to face. This allows us to have a level of understanding of navigating long distance relationships which leads to our chosen domain which Cindy will now talk about… 
