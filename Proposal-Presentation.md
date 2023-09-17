@@ -3,7 +3,9 @@ This page contains the slides used for our Proposal presentation - including inf
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
-[PDF of Proposal Presentation](CAAKE_DesignProposal.pdf)
+[PDF of Proposal](files/CAAKE_DesignProposal.pdf "Proposal Presentation PDF")
+
+
 
 # Script
 ### Slide One
