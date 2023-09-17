@@ -5,12 +5,8 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
 [PDF of Proposal](files/CAAKE_DesignProposal.pdf "Proposal Presentation PDF")
 
-[hello](images/proposal_slide1)
+![Alt Text](images/proposal_slide1.png)
 
-[[images/proposal_slide1|image of team intro slide, containing photos of team members as well as brief description of their skills]]\
-[[/images/path/to/image.ext|ALT TEXT]]
-
-[[https://github.com/UQdeco3500/CAAKE/wiki/files/proposal_slide1.png|alt=octocat]]
 
 
 # Script
