@@ -44,6 +44,7 @@ Almost all of the potential user we interviewed wanted a system that can facilit
 This will contain the feature where the user can have a chat and contact the other person. They can talk regularly and/or send a meeting arrangement to the other person. The receiver will have an option to accept the meeting (will go directly to their schedule in the calendar) or reschedule it (will send the sender back another meeting proposal time). On the due time of the meeting, a reminder/alert will pop and both of the parties can go and initiate the video call so they can have a deep meaningful conversation they needed.
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f87d3ef4-f927-42f1-949d-a6ee4d63b2bb)
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f9224306-0707-44af-9038-b8002c487538)
 
 **Reasoning:**
 
