@@ -28,16 +28,20 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
    - both user groups value an emotional connection despite the distance
    - parents value methods of communication that aren't reliant on internet connection
 
-### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
-- Scenarios were generated to better visualise and article the motivations and reasoning for using our concept
-- This helps us ensure that we are following a user-centric design, and provide context for design decisions
+### [Medium-Fidelity Prototypes](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
+- Medium fidelity prototypes were created to help visualise our concepts, but also for use to gather information on intended interactions
+- Two different versions were made, which we intend to later combine
 
+### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
+- Scenarios were generated to better visualise and articulate the motivations and reasoning for using our concept
+- This helps us ensure that we are following a user-centric design, and provide context for design decisions
 
 ## What We Need To Do
 ### Concept Selection
 - Priority number one is to consider all the information that we have gathered and select a concept
 - We have generated system requirements from user interviews and we have a good understanding of the needs and values of our users
 - In the past we have had troubles with deciding on the form of the prototype, in the name of being innovative and also ensuring that its form is appropriate for what we want to do with it
+- Prototypes were created to aide with the design making process, and once combined will become part of the final concept
 
 ### Interaction Prototyping
 - Once a concept is selected, we will break it down into its core interactions, and develop prototypes to test these interactions to evaluate whether it achieves it's intended goal, and how well it does so

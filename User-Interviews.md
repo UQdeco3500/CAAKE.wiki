@@ -459,3 +459,15 @@ Q3
 Storytelling and clock he would feel more emotionally connected
 with the art, somewhat but its not meaningful.
 
+### Test 3
+Q1.I preferred the "collation of photos (postcard vibes)" because it allows for a personal touch in sharing memories and emotions through photos and messages. It feels nostalgic and heartfelt. I also liked "shared music playlists" as it's a great way to convey emotions through music, and it can lead to discovering new songs and artists together. Lastly, "pillow" was intriguing because it offers a unique way to simulate physical presence and comfort, which can be especially meaningful in long-distance relationships.
+
+Q2. As the receiver, I would feel appreciated and connected. Knowing that someone took the time to create and send a message using one of these scenarios would make me feel special. It's a thoughtful way to maintain a connection when you can't be physically present, and it would definitely brighten my day.
+
+Q3. Yes, I would be interested in using this system with close friends and family. It adds depth to our communication beyond text messages or phone calls. These scenarios provide creative and emotional ways to express ourselves, making our interactions more meaningful and memorable.
+
+Q4. I believe my interaction with this system would enhance our conversations. I'd likely bring up the content from these scenarios in our next discussions, sparking more engaging conversations. I might use this system more often for special occasions or when I want to convey strong emotions, but I would still rely on our usual methods for everyday communication to maintain a balance.
+
+Q5. Yes, I believe it would improve our relationships. These scenarios would add depth, creativity, and emotional connection to our interactions. It would help us bridge the gap when we can't be physically present and create lasting memories. Overall, it would strengthen our bonds and make our relationships even more special.
+
+## Analysis

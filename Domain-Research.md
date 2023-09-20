@@ -73,5 +73,6 @@ _Shakeri, Geskkovitch, Garg, Neustaedter_
 - subtle and not explicitly saying 'i miss you' in the form of the lamp is less obtrusive and also gives better emotional response than just texting a number of the weather
 
 # Existing Solution Visuals
-Visual of an existing solution were retrieved to better understand how an existing app handles its user interactions. The app here is Whatsapp, which is a communication platform - one that users identified as a platform they would use to communicate with loved ones over a long distance.
+Visuals of an existing solution were retrieved to better understand how an existing app handles its user interactions. The app here is Whatsapp, which is a communication platform - one that users identified as a platform they would use to communicate with loved ones over a long distance.
+
 [PDF of Visuals](files/Existing_App_Reference.pdf "PDF of Whatsapp Screens")
