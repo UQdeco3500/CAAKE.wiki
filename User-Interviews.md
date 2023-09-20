@@ -460,7 +460,7 @@ Storytelling and clock he would feel more emotionally connected
 with the art, somewhat but its not meaningful.
 
 ### Test 3
-Q1.I preferred the "collation of photos (postcard vibes)" because it allows for a personal touch in sharing memories and emotions through photos and messages. It feels nostalgic and heartfelt. I also liked "shared music playlists" as it's a great way to convey emotions through music, and it can lead to discovering new songs and artists together. Lastly, "pillow" was intriguing because it offers a unique way to simulate physical presence and comfort, which can be especially meaningful in long-distance relationships.
+Q1. I preferred the "collation of photos (postcard vibes)" because it allows for a personal touch in sharing memories and emotions through photos and messages. It feels nostalgic and heartfelt. I also liked "shared music playlists" as it's a great way to convey emotions through music, and it can lead to discovering new songs and artists together. Lastly, "pillow" was intriguing because it offers a unique way to simulate physical presence and comfort, which can be especially meaningful in long-distance relationships.
 
 Q2. As the receiver, I would feel appreciated and connected. Knowing that someone took the time to create and send a message using one of these scenarios would make me feel special. It's a thoughtful way to maintain a connection when you can't be physically present, and it would definitely brighten my day.
 
