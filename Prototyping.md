@@ -3,3 +3,6 @@ This page contains information on the prototypes generated throughout the projec
 _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
 
 ## Medium Fidelity Prototypes
+
+Link to PDF's of the medium fidelity prototypes (MFP): 
+* [PDF of MFP 1](files/MFP1.pdy "MFP 1 PDF")
