@@ -292,7 +292,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 10. A software that doesn't have to take network latency into account and is able to be able to get a real feel for my daughter's daily life through the software.
 
-Interviewee Four
+####Interviewee Four
 1. As often as possible, maybe around once per day or 3 days maximum
 
 2. Both chatting and voice call
@@ -310,3 +310,24 @@ Interviewee Four
 9. There has been lack of physical touch
 
 10. I can't say for sure because I am not quite sure about the existing technology. Maybe faster plane so I can come to Australia faster haha 
+
+#### Interviewee Five
+1. At least once a week
+
+2. Video call once a week, messages for a non urgent communication
+
+3. I think we initiate more
+
+4. No currently just that
+
+5. We have dedicated day but sometimes we got busy and unable to make time on the designated day
+
+6. No it is not a big of a gap. However, back then in Canada we had this problem due to the huge time difference
+
+7. It is mostly the same since he used to live by himself for quite some time. However we can only meet face to face maybe once or twice a year
+
+8. Just WhatsApp
+
+9. They can not replace a face to face conversation, feeling wise. However, compare to the olden days it is way better now
+
+10. If we are able to meet anytime anywhere when we wanted to would be a great technology to have (probably not possible)
