@@ -15,12 +15,14 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
 ### [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
 - Two rounds of interviews were conducted (preliminary and scenario-based)
-- Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to [identify the following implications and values](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis) that users have within this space. Users want:
-   - to seek a deeper emotional connection when communicating with their loved ones 
-   - a more meaningful connection instead of small talk
-   - to connect with their loved ones that do not require internet connection
-   - to schedule time with each other to call
-   - more perspective than just the one-way screen
+- Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to [identify the following implications and values](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis) that users have within this space. 
+- From these implications we identified a design opportunity: to create a technological solution that helps users (international students and their parents) connect more meaningfully
+- We used insights from the interview to help form the following experience requirements:
+   - foster a deeper emotional connection when communicating with their loved ones 
+   - create a more meaningful communicative connection instead of small talk
+   - connect users in a way that does not require strong internet connection
+   - assist with scheduling time to connect
+   - provide more perspective than just the one-way screen
 
 - User values within this space include:
    - students value communicating with their parents (they communicate with them regularly)
