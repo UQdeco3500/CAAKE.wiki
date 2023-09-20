@@ -53,8 +53,20 @@ We allow the user to have a freedom to arrange their own meeting a discuss it wi
 
 ## Prototype Two
 [PDF of MFP 2](files/Abis_prototype.pdf "MFP 2 PDF")
-
+This prototype consists of 3 main pages (Connect, My Box and Home)
+<img width="790" alt="image" src="https://github.com/UQdeco3500/CAAKE/assets/89570658/9c06fcd8-ceb2-4121-b150-8c129840be48">
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f0d9c948-b070-4505-a74c-6b6e03ae482c)
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/fc1b1930-a4bc-44bd-8dea-1c9fdb5c76ea)
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/1e8cce58-942a-48b3-8129-2eeacc254c43)
 
+**Reasoning:**
+
+### Connect Page
+This page will consist of a page that allows the student to connect with their parents (separately or if they share an account) [parents to child/children vice-versa]. The communication systems are on the top right with conventional metaphors(icons) used for phone call, video call and chat/messages. The user's status will also be displayed so the other party is immediately aware and will not potentially interrupt the user if they are in an important activity. This status can be modified ('I'm in class') or is just one of the offered quick options such as 'Do Not Disturb' or 'Available'. This is drawn from our interview insights where both students and parents were struggling with clashing schedules and unfortunate timings of calls where the other party was unavailable to talk. 
+There will also be a 'My Saved Gifts' where the user can view all of the saved gifts that they have received from the other party. This will enable them to nostalgically look back at the memories they have shared, contributing towards the goal of building an emotional connection between the parties- a quality that users desired as per our interviews. This page will also contain the party's schedule for the week (or as they have set it) and their proposed meeting times which the user can accept or decline. 
+
+### Box Page
+This page will consist of the user's boxes for the other party/parties. This is where they will be collecting artefacts through 'cards'. There is a 'generate prompt' card that users can use to gain inspiration from if needed. The other cards displayed are for the user to click and fill in with either images, a voice message, text, videos or a video message. We are considering a functionality where the user can change the colour to categorise them - this may lead to the user correlating them by emotions. 
+
+### Home Page
+This page will consist of the user's information and is the place where they will be able to update their own information such as their status or schedule.
