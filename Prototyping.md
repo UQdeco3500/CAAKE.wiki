@@ -1,6 +1,9 @@
 This page contains information on the prototypes generated throughout the project, designed to gather feedback on key interactions - multiple iterations of fidelity are included.
 
-_[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
+_[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_\
+
+# Low Fidelity Prototypes
+
 
 # Medium Fidelity Prototypes
 Based off the requirements identified through user and desk research, prototypes were generated to help visualise conceptual ideas, as well as evaluate the effectiveness of certain interactions and how well they align with our project goals. No color has been used, so user can focus on evaluating the intention and the effectiveness of the features.
