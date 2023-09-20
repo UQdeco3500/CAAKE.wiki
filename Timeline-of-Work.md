@@ -3,11 +3,11 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 # [Domain Research](https://github.com/UQdeco3500/CAAKE/wiki/Domain-Research)
 This page contains information of desk research conducted within the identified domain space. 
 
+# [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
+This page contains information of the user interviews conducted throughout the design process - particularly the testing plans and its raw data.
+
 # [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis)
 This page contains information of the analysis of user interviews, the relevant insights and implications of the data.
-
-# [Prototyping](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
-This page contains information of the prototypes generated throughout the project, including multiple iterations of fidelity. 
 
 # [Prototyping](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
 This page contains information of the prototypes generated throughout the project, including multiple iterations of fidelity. 
