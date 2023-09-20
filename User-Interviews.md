@@ -166,6 +166,46 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 10. Being able to help do things like I'm physically there with them so I don't have to talk through them on how to solve a certain problem as it will sometimes lead to confusion and cause them to stress too much on it
 
+#### Interviewee Eight
+1. more than 3 times or 4 times a day
+
+2. video call using WhatsApp, you can see the face directly
+
+3. equally
+
+4. just talking the most important thing s looking at them directly and checking on them.
+
+5. time difference when they call in midnight I already sleep. Internet connection here is fast and Indonesia is not as good, got bothered by other activities.
+
+6. I thought that the family is losing direct connection with, there is something missing that cannot be replaced
+
+7. Instagram has funny features to call, more to what am I doing and WhatsApp call and message
+
+8. I don’t think there is limitation as of now compared to the past nowadays is way better.
+
+9. when call comes in it bothers the video call.
+
+#### Interviewee Nine
+1. Every day/few days
+
+2. Text, voice call
+
+3. Parents more
+
+4. No
+
+5. Unaligned schedules
+
+6. Yes to time difference
+
+7. I feel more independence, even though sometimes feel disconnected
+
+8. WhatsApp, zoom(rare)
+
+9. Bad call quality, bad signal reception
+
+10. Better platform in general, more natural way to reach each other
+
 ## Parents
 ### Interview Questions
 1. How often do you communicate with your child/children?
