@@ -10,7 +10,6 @@ Based off the requirements identified through user and desk research, prototypes
 
 ## Prototype One
 [PDF of MFP 1](files/DECO3500_Prototype.pdf "MFP 1 PDF")
-[PDF of Visuals](files/Existing_App_Reference.pdf "PDF of Whatsapp Screens")
 
 The prototype consist of 4 main pages (Home, Calendar/Schedule, Box, and Chat)
 
