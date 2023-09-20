@@ -17,7 +17,7 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 - Two rounds of interviews were conducted (preliminary and scenario-based)
 - Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to [identify the following implications and values](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis) that users have within this space. 
 - From these implications we identified a design opportunity: _to create a technological solution that helps users (international students and their parents) connect more meaningfully_
-- We used insights from the interview to help form the following experience requirements:
+- We used insights from the interview to help form the following experience requirements for our design opportunity:
    - foster a deeper emotional connection when communicating with their loved ones 
    - create a more meaningful communicative connection instead of small talk
    - connect users in a way that does not require strong internet connection
