@@ -30,8 +30,8 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
    - both user groups value an emotional connection despite the distance
    - parents value methods of communication that aren't reliant on internet connection
 
-### [Medium-Fidelity Prototypes](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
-- Medium fidelity prototypes were created to help visualise our concepts, but also for use to gather information on intended interactions
+### [Prototypes](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
+- Low and medium fidelity prototypes were created to help visualise our concepts, but also for use to gather information on intended interactions
 - Two different versions were made, which we intend to later combine
 
 ### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
