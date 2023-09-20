@@ -21,13 +21,6 @@ In this page we plan on having a calendar to display the meeting schedule that h
 
 **Reasoning:**
 
-The homepage can also be access through widget for quick access to status and generative prompts for encouragement. Some parents feel neglected by their children and vice versa. By displaying memorable gifts/artefacts they received from parent/student that have been collected daily/weekly in the homepage and through the widget, the user will be reminded on those memorable moments/things that they have and feel connected or loved.
-
-### Calendar/Schedule
-In this page we plan on having a calendar to display the meeting schedule that has been arranged by the user to make sure they are on track and notified with their deep conversation meeting they have planned throughout the week/month.
-
-**Reasoning:**
-
 From the feedbacks we gathered many of the potential user struggle with clashing schedules and time difference between countries when calling each other. Calendar is commonly known and very effective method to organize a meeting schedule. It encourage them to be time discipline, allow them to avoid time clashes, and allow the user to make a dedicated time for the other person to make it a more meaningful meeting. This way they can overcome the clashing schedule and time difference problem.
 
 ### Box
@@ -42,7 +35,7 @@ This will contain the feature where the user can have a chat and contact the oth
 
 **Reasoning:**
 
-We allow the user to have a freedom to arrange their own meeting a discuss it with the other person. From the feedbacks we found out that emotions usually conveyed with in-person communication (body language for example) is missed in conventional communication. By focusing on video calls, it will overcome the body language barier that they are not able to in any other form of communication such as messages and phone calls.
+We allow the user to have a freedom to arrange their own meeting a discuss it with the other person. From the feedbacks we found out that emotions usually conveyed with in-person communication (body language for example) is missed in conventional communication. By focusing on video calls, it will overcome the body language barrier that they are not able to in any other form of communication such as messages and phone calls.
 
 
 # Medium Fidelity Prototypes
