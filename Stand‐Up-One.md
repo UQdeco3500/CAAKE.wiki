@@ -33,7 +33,7 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 - Two different versions were made, which we intend to later combine
 
 ### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
-- Scenarios were generated to better visualise and article the motivations and reasoning for using our concept
+- Scenarios were generated to better visualise and articulate the motivations and reasoning for using our concept
 - This helps us ensure that we are following a user-centric design, and provide context for design decisions
 
 ## What We Need To Do
