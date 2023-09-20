@@ -6,7 +6,7 @@ This page contains information of desk research conducted within the identified 
 # [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
 This page contains information of the user interviews conducted throughout the design process - particularly the testing plans and its raw data.
 
-# [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis)
+# [Interview Analysis](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis)
 This page contains information of the analysis of user interviews, the relevant insights and implications of the data.
 
 # [Prototyping](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
