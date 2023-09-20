@@ -1,1 +1,46 @@
+# State of the Project
+This page contains information of the state of the project as of the first stand-up (September 21st 2023), along with key outcomes and action items.
+
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
+
+## What We've Done
+### Identified a Domain and Target Audience
+- We chose to focus on long-distance relationships between international students and their parents
+
+### [Desk Research](https://github.com/UQdeco3500/CAAKE/wiki/Domain-Research)
+- Academic papers surrounding the domain of long-distance relationships were studied
+  - This includes information on how people interact in a long-distance relationship
+  - Additionally, research was done on existing solutions in the space and their strengths/weaknesses
+- This helped us gain an insight on values of stakeholders, and how existing solutions navigate the problems within the space
+
+### [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
+- Two rounds of interviews were conducted (preliminary and scenario-based)
+- Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to [identify the following implications and values](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis) that users have within this space. Users want:
+   - to seek a deeper emotional connection when communicating with their loved ones 
+   - a more meaningful connection instead of small talk
+   - to connect with their loved ones that do not require internet connection
+   - to schedule time with each other to call
+   - more perspective than just the one-way screen
+
+- User values within this space include:
+   - students value communicating with their parents (they communicate with them regularly)
+   - students value their independence
+   - both user groups value an emotional connection despite the distance
+   - parents value methods of communication that aren't reliant on internet connection
+
+### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
+- Scenarios were generated to better visualise and article the motivations and reasoning for using our concept
+- This helps us ensure that we are following a user-centric design, and provide context for design decisions
+
+
+## What We Need To Do
+### Concept Selection
+- Priority number one is to consider all the information that we have gathered and select a concept
+- We have generated system requirements from user interviews and we have a good understanding of the needs and values of our users
+- In the past we have had troubles with deciding on the form of the prototype, in the name of being innovative and also ensuring that its form is appropriate for what we want to do with it
+
+### Interaction Prototyping
+- Once a concept is selected, we will break it down into its core interactions, and develop prototypes to test these interactions to evaluate whether it achieves it's intended goal, and how well it does so
+
+### Iterations of Concept
+- Through feedback from prototyping, we will evolve our concept to better suit the needs of our users, and work towards creating a higher-fidelity prototype

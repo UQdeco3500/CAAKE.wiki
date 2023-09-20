@@ -5,3 +5,6 @@ This page contains information of desk research conducted within the identified 
 
 # [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
 This page contains information of the user interviews conducted throughout the project - included the raw data as well as analysis and evaluations.
+
+# [Prototyping](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping)
+This page contains information of the prototypes generated throughout the project, including multiple iterations of fidelity. 

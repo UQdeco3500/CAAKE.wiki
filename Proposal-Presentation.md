@@ -3,7 +3,14 @@ This page contains the slides used for our Proposal presentation - including inf
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
-[PDF of Proposal](files/CAAKE_DesignProposal.pdf "Proposal Presentation PDF")
+Link to download a pdf version of the proposal powerpoint: [PDF of Proposal](files/CAAKE_DesignProposal.pdf "Proposal Presentation PDF")
+
+![team introduction slide, including photos of team members accompanied by a short description of their skills](images/proposal_slide1.png)
+![domain & problem space slide, containing dot points and relevant images of a research regarding the domain space](images/proposal_slide2.png)
+![audience & design opportunities design space, including information on the target audience and key insights from interviews](images/proposal_slide3.png)
+![research and concepts slide, containing key insights from research as well as possible concepts to explore](images/proposal_slide4.png)
+![plan of work slide, containing a general timeline of the planned tasks to carry out to complete this project](images/proposal_slide5.png)
+
 
 
 

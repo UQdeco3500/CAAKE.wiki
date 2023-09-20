@@ -11,7 +11,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 3. Do they initiate conversations more or do you?
 
-4. Are there any other ways you spend time with them apart from just talking? (movie watch parties, online games etc)
+4. Are there any other ways you spend time with them apart from just talking? (movie watch parties, online games etc.)
 
 5. What are some difficulties when connecting with your parents since moving?
 
@@ -38,9 +38,9 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 6. Time difference is also one of the difficulties as well, but it is not that annoying. Because there is only 3 hours difference and it is usually easy to find a time to talk. 
 
-7. Being in Australia has made my relationship with my parents closer than before, maybe it is because I have been in Australia for almost 4 years and it feels kinda weird because I lived with them before I came here, so it feels like there is something missing Technology 
+7. Being in Australia has made my relationship with my parents closer than before, maybe it is because I have been in Australia for almost 4 years and it feels kind of weird because I lived with them before I came here, so it feels like there is something missing Technology 
 
-8. We usually use social media like Whatsapp to communicate because it is one of the mostly used social media back in my country. 
+8. We usually use social media like WhatsApp to communicate because it is one of the mostly used social media back in my country. 
 
 9. As I mentioned before, internet connection has to be good and stable, otherwise, it is super annoying when the voice is laggy or maybe the connection got cut 
 
@@ -55,15 +55,15 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 4. No
 
-5. Wifi connection ig 
+5. Wi-Fi connection Instagram
 
-6. No time difference is only 2 houres so its not that bad since I stay up later than them, eg even if i call at 10pm aus, theyll still be awake
+6. No time difference is only 2 hours so its not that bad since I stay up later than them, eg even if i call at 10pm aus, theyll still be awake
 
 7. Actually, the distance made the relationship better but whenever I see them physically we fight a lot
 
-8. Whatsapp
+8. WhatsApp
 
-9. Wifi connection
+9. Wi-Fi connection
 
 10. Uhh nah tech is the problem
 
@@ -72,7 +72,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 2. We usually video call
 
-3. They are usually the one to start the convo
+3. They are usually the one to start the conversation
 
 4. Right now [traditional communication] is the only way we spend time together
 
@@ -97,9 +97,9 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 7. Becoming less dependent to them, and not sharing daily things. Only the milestones
 
-8. Whatsapp / Facetime and sometimes Instagram
+8. WhatsApp / Facetime and sometimes Instagram
 
-9. Poor connection [wifi]
+9. Poor connection [Wi-Fi]
 
 10. Something that can help me feel satisfied when calling them, not just talking or seeing each other.
 
@@ -108,7 +108,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 2. FaceTime or voice call
 
-3. My parents usually start FaceTiming me
+3. My parents usually start Face Timing me
 
 4. No, not really
 
@@ -120,7 +120,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 8. FaceTime
 
-9. It significantly reduces the battery of my phone so i need a charger when I FaceTime with them.
+9. It significantly reduces the battery of my phone so I need a charger when I FaceTime with them.
 
 10. Not reducing the battery and easily communicating without full internet.
 
@@ -139,16 +139,16 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 7. Distance doesn't affect love but parents worry
 
-8. Wechat and phone, send messages in time
+8. WeChat and phone, send messages in time
 
 9. The image is not vivid enough, the sense are not good enough, and through the screen, you will feel powerless
 
 10. Meet frequently, transfer money, buy gifts, video chat, give advice, comfort emotions
 
 #### Interviewee Seven
-1. Usually when there's something important to talk about or to let them know if im going somewhere or coming back froem somewhere (e.g. work)
+1. Usually when there's something important to talk about or to let them know if I'm going somewhere or coming back from somewhere (e.g. work)
 
-2. All of the above xD but it usually depends like if I'm at home, I'll sometimes video call and voice call, and if I'm at work or uni, I will usually text instead.
+2. All of the above but it usually depends like if I'm at home, I'll sometimes video call and voice call, and if I'm at work or university, I will usually text instead.
 
 3. It depends, if it's my mom then we both usually will initiate conversations. basically goes back and forth until one of us has to go. if it's my dad then usually ill be the one to initiate conversations cause my dad doesn't really talk as much as my mom.
 
@@ -158,13 +158,53 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 6. Nope not really a problem as we're only just 2 hours in time difference
 
-7. Not much, pretty much been the same even if i was back home with them. guess it was because we were able to keep in contact with video calls, voice calls and text
+7. Not much, pretty much been the same even if I was back home with them. guess it was because we were able to keep in contact with video calls, voice calls and text
 
-8. WhatsApp for video, voice and text messaging. Sometimes I call them using the normal phone line in case there isnt any wifi to use WhatsApp
+8. WhatsApp for video, voice and text messaging. Sometimes I call them using the normal phone line in case there isn't any Wi-Fi to use WhatsApp
 
-9. Probably being able to see what they are seeing most of the time and being able to help them like as if im practically there with them. Cause due to the limitations of the camera, i'm only able to see a fraction of what they are able to see and doesn't provide me the full view of what they are seeing most of the time
+9. Probably being able to see what they are seeing most of the time and being able to help them like as if I'm practically there with them. Cause due to the limitations of the camera, I'm only able to see a fraction of what they are able to see and doesn't provide me the full view of what they are seeing most of the time
 
 10. Being able to help do things like I'm physically there with them so I don't have to talk through them on how to solve a certain problem as it will sometimes lead to confusion and cause them to stress too much on it
+
+#### Interviewee Eight
+1. more than 3 times or 4 times a day
+
+2. video call using WhatsApp, you can see the face directly
+
+3. equally
+
+4. just talking the most important thing s looking at them directly and checking on them.
+
+5. time difference when they call in midnight I already sleep. Internet connection here is fast and Indonesia is not as good, got bothered by other activities.
+
+6. I thought that the family is losing direct connection with, there is something missing that cannot be replaced
+
+7. Instagram has funny features to call, more to what am I doing and WhatsApp call and message
+
+8. I don’t think there is limitation as of now compared to the past nowadays is way better.
+
+9. when call comes in it bothers the video call.
+
+#### Interviewee Nine
+1. Every day/few days
+
+2. Text, voice call
+
+3. Parents more
+
+4. No
+
+5. Unaligned schedules
+
+6. Yes to time difference
+
+7. I feel more independence, even though sometimes feel disconnected
+
+8. WhatsApp, zoom(rare)
+
+9. Bad call quality, bad signal reception
+
+10. Better platform in general, more natural way to reach each other
 
 ## Parents
 ### Interview Questions
@@ -196,7 +236,7 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 3. It's actually a good mix – both my daughter and I initiate conversations. We have an open and comfortable dynamic where communication flows naturally from both sides.
 
-4. Absolutely, we find various ways to spend quality time together beyond just talking.  We love to dance, we share Tiktok and Youtube videos together. She loves to edit my photos and videos. We pray the rosary together. Watch movies. Sometimes play those games on messenger.
+4. Absolutely, we find various ways to spend quality time together beyond just talking.  We love to dance, we share TikTok and YouTube videos together. She loves to edit my photos and videos. We pray the rosary together. Watch movies. Sometimes play those games on messenger.
 
 5. While I'm proud of her growth, there are moments when I wish I could be physically closer to provide support during challenging times or important decisions she faces in life.
 
@@ -215,19 +255,19 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 2. We do text, voice call and video call but the most common is probably voice call.
 
-3. I mostly initiate conversations because there are times where they have a lot of assignments or they are busy with work which i understand that's why i take initiative.
+3. I mostly initiate conversations because there are times where they have a lot of assignments or they are busy with work which i understand that's why I take initiative.
 
 4. no just recommending movies or catching up with how they are socially sometimes
 
-5. probably timezone and sometimes them not having a lot of time to be able to talk
+5. probably time zone and sometimes them not having a lot of time to be able to talk
 
 6. yes, even if it's just a couple of hours it makes a big difference
 
-7. probably less time to do activities together but i understand that they are focusing on their studies and social life.
+7. probably less time to do activities together but I understand that they are focusing on their studies and social life.
 
-8. messenger, instagram and whatsapp
+8. messenger, Instagram and WhatsApp
 
-9. poor internet connection and my battery gets drained a lot when i video call with my child. Also, maybe a way to feel more connected with them when they are busy.
+9. poor internet connection and my battery gets drained a lot when I video call with my child. Also, maybe a way to feel more connected with them when they are busy.
 
 10. better internet connection and a system to remind them to maybe talk to me without me having to spam them.
 
@@ -246,13 +286,13 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 
 7. Sometimes there is a sense of powerlessness when you can't be there for important moments. Also, I would worry if she would be in danger in a foreign country or if she had a problem I would be afraid that she wouldn't be able to solve the problem.
 
-8. Wechat, phone call.
+8. WeChat, phone call.
 
 9. Sometimes there is a delay in calls or videos when the network is bad.
 
 10. A software that doesn't have to take network latency into account and is able to be able to get a real feel for my daughter's daily life through the software.
 
-Interviewee Four
+####Interviewee Four
 1. As often as possible, maybe around once per day or 3 days maximum
 
 2. Both chatting and voice call
@@ -265,8 +305,157 @@ Interviewee Four
 
 7. It makes me miss my son more and more concerned about him
 
-8. Smartphone app, such as whatsapp video and audio call
+8. Smartphone app, such as WhatsApp video and audio call
 
 9. There has been lack of physical touch
 
 10. I can't say for sure because I am not quite sure about the existing technology. Maybe faster plane so I can come to Australia faster haha 
+
+#### Interviewee Five
+1. At least once a week
+
+2. Video call once a week, messages for a non urgent communication
+
+3. I think we initiate more
+
+4. No currently just that
+
+5. We have dedicated day but sometimes we got busy and unable to make time on the designated day
+
+6. No it is not a big of a gap. However, back then in Canada we had this problem due to the huge time difference
+
+7. It is mostly the same since he used to live by himself for quite some time. However we can only meet face to face maybe once or twice a year
+
+8. Just WhatsApp
+
+9. They can not replace a face to face conversation, feeling wise. However, compare to the olden days it is way better now
+
+10. If we are able to meet anytime anywhere when we wanted to would be a great technology to have (probably not possible)
+
+# Asynchronous Communication User Testing
+To find out if users can connect emotionally through asynchronous communication
+
+## Research Questions
+1. does using this system actually achieve our project goal? -> do users connect more meaningfully with the addition of asynchronous communication
+
+2. do users show emotions in response to asynchronous communication? -> specifically, can users find meaningful communication in asynchronous communication to a similar degree as synchronous communication
+
+3. are users even interested to put effort in interacting with a system not knowing when the receiver will interact with it? -> would users consider using this form of communication to compliment current communication methods or replace them - additionally what are their intentions with using an asynchronous system?
+
+4. does using this asynchronous system affect later synchronous communication? -> do the asynchronous interactions prompt users to talk about it when they are talking to their parents in real-time?
+
+5. what form of asynchronous communication do users prefer? -> do users prefer the literal delayed interactions of current communication methods or the more subtle methods to show their loved ones that they are thinking of them/care for them
+
+6. how does the use of asynchronous communication address the pain points identified? -> time difference, inability to share verbal cues, current communication lacks emotional meaning, lack of a tangible, physical experience, parents feel neglected by their children
+
+## Forms of Asynchronous Communication
+
+1. collation of photos (postcard vibes) -> Users can create and send digital postcards or greeting cards with personalized messages and images that evoke emotions, such as gratitude, love, or nostalgia. The receiver can access these postcards whenever they are available, not necessarily as soon as they are sent.
+
+2. voicemails and/or voice notes -> Users can send recorded voice messages or audio notes to each other. The tone, emotion, and intonation in their voices can convey a wide range of emotions. The receiver can access these voicemails whenever they are available, not necessarily as soon as they are sent.
+
+3. video messages/vlogs -> Users can record and send short video messages or vlogs sharing their thoughts, experiences, or reactions. Facial expressions and body language enhance emotional expression. The receiver can access these videos whenever they are available, not necessarily as soon as they are sent.
+
+4. art/drawing -> Users can create and share digital art, drawings, or doodles that convey emotions and personal experiences. Artistic expression can be a powerful way to connect. The receiver can access these drawings whenever they are available, not necessarily as soon as they are sent.
+
+5. shared music playlists -> Users can curate and share music playlists that reflect their emotions, moods, or experiences. Sharing favorite songs or music that resonates with them can convey emotions effectively.
+
+6. collaborative story telling -> Users can participate in collaborative storytelling where they take turns contributing to a shared story or narrative, allowing for creative expression and emotional engagement.
+
+7. shared time capsule -> Users collaborate on a digital time capsule. They take turns adding photos, videos, voice messages, or written notes that represent their current emotions, experiences, and wishes. The time capsule is set to be opened on a future date, providing a way to share and reflect on their emotional journeys.
+
+8. collaborative photo album -> Users can create collaborative photo albums or galleries where they upload and share images that capture their emotions, experiences, and memories.
+
+9. pillow -> Users each have a smart pillow that can inflate or deflate to create a hugging sensation. When one user interacts with their pillow, it sends a signal to the other user's pillow, mimicking a virtual embrace.
+
+10. clock -> A physical clock with a customizable face that displays different images or patterns based on the sender's emotions. Users can change the clock's appearance remotely to communicate their feelings.
+
+11. sculpture -> Users have physical sculptures that change shape or position in response to their emotions, such as expanding, contracting, or shifting colors. These sculptures serve as a dynamic representation of their feelings.
+
+12. lamp -> Essentially the Nostos Lamp, users have a physical lamp that has a hue based on the weather in the other users' area. Users can send weather information to their corresponding lamp, showing the other user that they're thinking of them and how the weather is in their area that's different than literally telling them.
+
+## Interview Questions
+
+1. Between the 12 scenarios shown, which 3 did you prefer and why?
+
+2. If you were to be the receiver of this asynchronous communication, how would you feel?
+
+3. Would you be interested in using this system to communicate with your ____, and why?
+
+4. Would your interaction with this system affect how you talk to your ___ now? For example, would you bring up what you saw in the next conversation with them? Would you use this more than what you use now? Would you use what you use now more, less, or the same?
+
+5. Do you think using this system would improve your current relationship with your ___ ?
+
+## Results
+
+### Test 1
+voicemails and/or voice notes
+why - the video is not convenient but the voice can still convey emotion
+- collaborative story telling
+
+Q1 - nice to share our daily life 
+need to talk to your parents = you can still talk to your parents 
+it can work as a conversation starter, and can lead to more interesting stuff which enhances the communication
+Q2 - to share your daily life
+Q3 - it’s similar to how I talk to them in WeChat, conversation starter - parents don’t like to move around different apps, so smth that’s combined might be better
+Q4 - yeah
+
+collaborative story telling
+why - and talk to your parents about the basic day-to-day lifestyle is kind of boring, but talking through a story you can express emotion - the parents want to tell the child about a story, and and can tell the child to be strong etc.
+if you want to be this this, you need to get up @ 7am
+
+Q1 - regular talking it’s boring - story way is more interesting and more attractive, spend more time to read through it
+Q2 - some parents don’t want to speak with their our experiences, bc u are my parents you say blah blah and I don’t want to listen to it, 
+- telling them what’s happening in your life but in a fun way, because sometimes when you talk to them it’s not fun enough (it’s boring)
+Q3 - depends on the situation, if it’s more related to to your daily life it’s likely to come up in conversation -> but if they try to tell you what to do i won’t listen 
+- when you are free, could be interesting
+- when you are busy, would ignore it
+Q4 - depends on the story
+
+collation of photos (postcard vibes)
+why - every photo takes the memory of that specific time, you can keep it and collect information on your daily life - like I've been here today, like in her in her in here, and just talk to my parents about where I have been in general (similar to voice notes) — also more convenient than the video (doesn’t like talking videos)
+
+Q1 - (didn’t send u any photos) -> feel sad
+(did send you photos) -> feel included, oh even though I wasn’t there, I'm still part of the family
+Q2 - random photo is not meaningful enough (by itself), a collection tells the whole day what you were doing, over multiple pictures can tell lots of things
+Q3 - wouldn’t send photos directly through,
+- would not text anymore for two reasons
+1. dad is too busy, dad and I have our own private, sending photos and messages is enough, bc it lets them know you are safe, that’s enough
+2. don’t want to reply frequent
+Q4 - it would improve (bc the text is so powerless, bc you didn’t express your emotions), the photos show what you are experiencing, images can help you see and you don’t have to imagine and you can actually see it - you can be more experienced on it
+
+### Test 2
+Collaborative story telling
+Random topic comes up and then they start talking about it.
+Word of the day
+Sometimes when you have nothing to think about, its hard to think of topics but random stuff comes up
+
+Art / Drawings
+Because he like drawing and his mum likes drawing
+Meaningful activity
+
+Clock
+He likes the idea but what he wants to understand is that the clock will always change
+how are we planning to track the emotional change
+does the user have to manually fill it up
+will it detect facial features?
+When he’s feeling sad, he wouldn’t input that data.
+It will be dope if someone looks at my face, it will automatically see my face and changes based on that.
+Mirror → It changes when you’re sad, maybe show pictures
+Universally blue = sadness. but its his fav color but he wouldn’t look at blue and think of sad.
+
+Q1.
+He would be happy. because of the prompt it will give a new perspective, it will make him understand “oh this is how he see those stuff”. It will help get a better understanding for each other. Collaborative story telling will help closeness to develop
+With the art one, he doesn’t really think he would use it a lot. Only when he is happy that's the only time where he would feel like drawing a lot. It’s not super meaningful, it will only happen when he’s excited
+With the clock, as a receiver, I would like to receive, if it’s a two way thing, what it’s captured from the last day about her. If they are using it the same time, what is her current mood. He wants to know recent moods about her parents. Me not being there u won’t really tell. If you’re video calling, they can hide their emotion. With more recent pictures, you can tell if they’re happy or if something is bothering them.
+
+Q2
+Storytelling- might improve communication, because with that multiple exchanges, don't really text right now because don't think about what they will share, if there is a prompt then that prompts more communication on text so it adds more meaningful
+Art - won’t really change communication. it’s just a gestures. You know how you give someone something, they would be happy during that moment.
+Clock - If it shows him captures, it will uplift his mood based on what she feels. Gives him information about his parents far away. Meaningful communication as he will get to see the back end communication through this. He feels more involved in her day to day interactions (vice versa). He doesn’t mind when his parents see what he feels throughout the day.
+If they see it, sometimes this might give them initiative.
+
+Q3
+Storytelling and clock he would feel more emotionally connected
+with the art, somewhat but its not meaningful.
+
