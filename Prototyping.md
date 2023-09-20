@@ -6,6 +6,8 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 Based off the requirements identified through user and desk research, prototypes were generated to help visualise conceptual ideas, as well as evaluate the effectiveness of certain interactions and how well they align with our project goals. No color has been used, so user can focus on evaluating the intention and the effectiveness of the features.
 
 ## Prototype One
+[PDF of MFP 1](files/DECO3500_Prototype "MFP 1 PDF")
+
 The prototype consist of 4 main pages (Home, Calendar/Schedule, Box, and Chat)
 
 ### Homepage
@@ -44,6 +46,10 @@ This will contain the feature where the user can have a chat and contact the oth
 
 We allow the user to have a freedom to arrange their own meeting a discuss it with the other person. From the feedbacks we found out that emotions usually conveyed with in-person communication (body language for example) is missed in conventional communication. By focusing on video calls, it will overcome the body language barier that they are not able to in any other form of communication such as messages and phone calls.
 
-Link to PDF's of the medium fidelity prototypes (MFP): 
-* [PDF of MFP 1](files/DECO3500_Prototype "MFP 1 PDF")
-* [PDF of MFP 2](files/Abis_prototype "MFP 2 PDF")
+## Prototype Two
+[PDF of MFP 2](files/Abis_prototype "MFP 2 PDF")
+
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f0d9c948-b070-4505-a74c-6b6e03ae482c)
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/fc1b1930-a4bc-44bd-8dea-1c9fdb5c76ea)
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/1e8cce58-942a-48b3-8129-2eeacc254c43)
+
