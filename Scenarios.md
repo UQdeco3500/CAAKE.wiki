@@ -1,3 +1,40 @@
-This page contains information on ____
-
 _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
+
+## Purpose
+
+Scenarios are a powerful tool to illustrate motivations and further understand our target users based on our findings from previous interviews. This will ensure that our design is user-centric whilst offering context for our design decisions. Thus, we can gain a clearer understanding of the challenges and motivations our target users can face.
+
+## Current Approaches
+
+There are currently two different approach for our system:
+
+1. Digital → In the realm of current technological solutions, a system that approaches the power of synchronous communication digitally where physical presence is not required for meaningful interactions. Can enhanced interactions such as messaging apps and video calls be sufficient to enhance these emotional connection? 
+_Example Approach:_ A digital box that can be opened whilst on video call to help initiate conversations during the call. For more details visit: [Medium Fidelity Prototypes](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping#medium-fidelity-prototypes)
+
+2. Physical → The physical approach explores the possible user of interactive components for our system. Is there a need for physical elements to create a stronger emotional bond? Or is a digital system be sufficient due to technology driven world that currently exists.
+_Example Approach:_ An app paired with a physical artefact, enabling users to send and receive prompts, challenges, and messages, creating a unique and dynamic shared experience.
+
+## Scenario One - Digital Approach
+In this scenario, we delve into the experience of a student and an international parent who yearns to connect with each other despite the long distance relationship. Due to the Chinese culture, it poses a challenge for students on how to initiate conversations and forge meaningful connection with their parents with technology gap. 
+
+**POV of an International student:**
+Yuyue, a Chinese international student studying at the University of Queensland, lives alone in a student apartment in the city centre of Brisbane, while her parents have been staying in China for a prolonged period. She is separated from her parents and with a two-hour time difference. Yuyue sometimes felt isolated and homesick and wanted to have a conversation with her parents to ease her homesickness. Due to the introverted nature of Chinese people, she will be shy to express I miss you directly to her parents. Therefore, she will think of sharing with her parents what she has experienced abroad to maintain the parent-child relationship. However, sometimes she needs to figure out where to start or what to share with her parents. During this moment, she found a mobile application that contained a digital photo frame. Digital photo frames enable users to upload or review photos. Regardless of whatever time of day they are sent, users can access the photos in the digital photo frame at any time, thus breaking down the constraints imposed by long distances, such as time differences and discrepancies in life. Yuyue believes that photos display her daily activities in a direct approach, and that photographs can visually present to her parents what she is doing, which is more intuitive to share than just textual or verbal descriptions, thereby strengthening the parent-child relationship between her and her parents.
+
+**POV of a Parent:**
+Hua is a parent of an international student whose only child is studying abroad, and although he is very supportive of his daughter venturing out and living on her own in another country, he still can't help worrying about how his daughter is faring, whether she is in trouble, or whether she has encountered any other special problems in her life or in her health. Although he doesn't want to be the kind of parent who keeps an eye on his child at all times and interrupts his child's studies, he still wants to know how his child is doing. He is not very proficient in operating different mobile applications, but his daughter recommended he use this digital photo frame application to view the photos posted by his children and to discover his daughter's daily routine. This way, he doesn't have to be concerned about his daughter's difficulties, and he can start a conversation with her about the photos, which will enhance the relationship between the two of them.
+
+
+## Scenario Two - Physical Approach
+By investigating these scenarios, we gain a better understanding of different user experience our concept needs to accomodate for in our system. Compared to interview results, scenarios allows us to emphasise user-centric focus for our design process and as well as addressing possible real-world challenges faced by our primary users.
+
+**POV of an International Student:**
+Celine is an International Student at University of Queensland from France. There is an 8 hr difference between Paris and Brisbane which makes talking to her mum pretty difficult. Their main communication is through texting but at the same time they are both busy as Celine has a lot of assignments whilst her mum has work. Celine usually talks to her mum at night around 8pm because it’s her mum’s lunch break so they get to catch up and talk about how their days went. Celine really misses her mum and wants to know how she’s doing but they only have 15-30 mins to talk so she always let her mum talk first and ask her how’s her day going, which means she doesn't have time to talk about how her day went in detail. She misses details like how she was able to connect with new people from the social club she went to during the weekend etc.
+Despite these challenges, Celine has a desire to talk to her mum and let her know what she's up to. She finds it difficult to initiate text conversations, but when there are major events and milestones it's easier for her to text her mom, because she can just send photos and doesn't have to think about what to text to talk to her mum. Recently, she stumbles upon a photo of her and her mum in her “for you - memories” from her photos app. She screenshots this and decide to send it to her mum which they laughed and reminisced about. Moments like these brings a smile to Celine’s face as they get to bond into their shared moments not just in the present but also from the past. Recently she feels a little bit distance from her mum and wants to enhance her conversations with her to feel more connected even when they have issues like time difference and distance. Celine discovered an app which she wants to try with her mum as it has a physical artefact which hopefully allows her to feel more connected with her mum.
+
+**POV of a Parent:**
+
+Anna is a single parent mum that constantly communicates with her daughter. She always tries to initiate conversations because she is worried about her daughters’ health and well being but she works 4 days a week 9-5pm which makes talking to her daughter difficult (8hr difference). She knows that her daughter is busy with her studies and her social life which is why she doesn’t want to burden her kid by texting her too much. When Anna takes short breaks from work or when gets home, she always make sure to text her daughter and checks up on her but she feels a lacks emotional connection with just constant texts.
+Anna also has a busy schedule due to work meetings and schedules which makes synchronous communication really difficult except for her days off but her and her daughter’s schedule doesn’t always match up which makes her feel sad when she’s at home alone missing her daughter. One night after work, Anna receives an unexpected message from her daughter which is a photo of them travelling together in Japan. The surprise brightens her night despite her busy and tiring day from work. Her daughter introduces an app with an accompanying interactive artefact which she is excited to try out as she hopes to feel more connected when she’s home alone missing her child.
+
+By creating these scenarios, we gain a better understanding of different user experience our concept needs to accomodate for in our system. Compared to interview results, scenarios allows us to emphasise user-centric focus for our design process and as well as addressing possible real-world challenges faced by our primary users.
+
