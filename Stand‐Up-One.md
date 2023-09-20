@@ -15,7 +15,7 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
 ### [User Interviews](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
 - Two rounds of interviews were conducted (preliminary and scenario-based)
-- Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to identify the following implications and values that users have within this space. Users want:
+- Interviews were targeted to gather information from both our target users, students and parents, and from preliminary interviews we were able to [identify the following implications and values](https://github.com/UQdeco3500/CAAKE/wiki/Interview-Analysis) that users have within this space. Users want:
    - to seek a deeper emotional connection when communicating with their loved ones 
    - a more meaningful connection instead of small talk
    - to connect with their loved ones that do not require internet connection
@@ -28,7 +28,9 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
    - both user groups value an emotional connection despite the distance
    - parents value methods of communication that aren't reliant on internet connection
 
-### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/User-Interviews)
+### [Scenarios](https://github.com/UQdeco3500/CAAKE/wiki/Scenarios)
+- Scenarios were generated to better visualise and article the motivations and reasoning for using our concept
+- This helps us ensure that we are following a user-centric design, and provide context for design decisions
 
 
 ## What We Need To Do
