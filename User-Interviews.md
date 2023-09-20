@@ -331,3 +331,58 @@ _[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of
 9. They can not replace a face to face conversation, feeling wise. However, compare to the olden days it is way better now
 
 10. If we are able to meet anytime anywhere when we wanted to would be a great technology to have (probably not possible)
+
+# Asynchronous Communication User Testing
+To find out if users can connect emotionally through asynchronous communication
+
+## Research Questions
+1. does using this system actually achieve our project goal? -> do users connect more meaningfully with the addition of asynchronous communication
+
+2. do users show emotions in response to asynchronous communication? -> specifically, can users find meaningful communication in asynchronous communication to a similar degree as synchronous communication
+
+3. are users even interested to put effort in interacting with a system not knowing when the receiver will interact with it? -> would users consider using this form of communication to compliment current communication methods or replace them - additionally what are their intentions with using an asynchronous system?
+
+4. does using this asynchronous system affect later synchronous communication? -> do the asynchronous interactions prompt users to talk about it when they are talking to their parents in real-time?
+
+5. what form of asynchronous communication do users prefer? -> do users prefer the literal delayed interactions of current communication methods or the more subtle methods to show their loved ones that they are thinking of them/care for them
+
+6. how does the use of asynchronous communication address the pain points identified? -> time difference, inability to share verbal cues, current communication lacks emotional meaning, lack of a tangible, physical experience, parents feel neglected by their children
+
+## Forms of Asynchronous Communication
+
+1. collation of photos (postcard vibes) -> Users can create and send digital postcards or greeting cards with personalized messages and images that evoke emotions, such as gratitude, love, or nostalgia. The receiver can access these postcards whenever they are available, not necessarily as soon as they are sent.
+
+2. voicemails and/or voice notes -> Users can send recorded voice messages or audio notes to each other. The tone, emotion, and intonation in their voices can convey a wide range of emotions. The receiver can access these voicemails whenever they are available, not necessarily as soon as they are sent.
+
+3. video messages/vlogs -> Users can record and send short video messages or vlogs sharing their thoughts, experiences, or reactions. Facial expressions and body language enhance emotional expression. The receiver can access these videos whenever they are available, not necessarily as soon as they are sent.
+
+4. art/drawing -> Users can create and share digital art, drawings, or doodles that convey emotions and personal experiences. Artistic expression can be a powerful way to connect. The receiver can access these drawings whenever they are available, not necessarily as soon as they are sent.
+
+5. shared music playlists -> Users can curate and share music playlists that reflect their emotions, moods, or experiences. Sharing favorite songs or music that resonates with them can convey emotions effectively.
+
+6. collaborative story telling -> Users can participate in collaborative storytelling where they take turns contributing to a shared story or narrative, allowing for creative expression and emotional engagement.
+
+7. shared time capsule -> Users collaborate on a digital time capsule. They take turns adding photos, videos, voice messages, or written notes that represent their current emotions, experiences, and wishes. The time capsule is set to be opened on a future date, providing a way to share and reflect on their emotional journeys.
+
+8. collaborative photo album -> Users can create collaborative photo albums or galleries where they upload and share images that capture their emotions, experiences, and memories.
+
+9. pillow -> Users each have a smart pillow that can inflate or deflate to create a hugging sensation. When one user interacts with their pillow, it sends a signal to the other user's pillow, mimicking a virtual embrace.
+
+10. clock -> A physical clock with a customizable face that displays different images or patterns based on the sender's emotions. Users can change the clock's appearance remotely to communicate their feelings.
+
+11. sculpture -> Users have physical sculptures that change shape or position in response to their emotions, such as expanding, contracting, or shifting colors. These sculptures serve as a dynamic representation of their feelings.
+
+12. lamp -> Essentially the NostosLamp, users have a physical lamp that has a hue based on the weather in the other users' area. Users can send weather information to their corresponding lamp, showing the other user that they're thinking of them and how the weather is in their area that's different than literally telling them.
+
+## Interview Questions
+
+1. Between the 12 scenarios shown, which 3 did you prefer and why?
+
+2. If you were to be the receiver of this asynchronous communication, how would you feel?
+
+3. Would you be interested in using this system to communicate with your ____, and why?
+
+4. Would your interaction with this system affect how you talk to your ___ now? For example, would you bring up what you saw in the next conversation with them? Would you use this more than what you use now? Would you use what you use now more, less, or the same?
+
+5. Do you think using this system would improve your current relationship with your ___ ?
+
