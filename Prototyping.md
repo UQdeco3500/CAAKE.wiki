@@ -37,4 +37,5 @@ This will contain the feature where the user can have a chat and contact the oth
 We allow the user to have a freedom to arrange their own meeting a discuss it with the other person. From the feedbacks we found out that emotions usually conveyed with in-person communication (body language for example) is missed in conventional communication. By focusing on video calls, it will overcome the body language barier that they are not able to in any other form of communication such as messages and phone calls.
 
 Link to PDF's of the medium fidelity prototypes (MFP): 
-* [PDF of MFP 1](files/MFP1.pdy "MFP 1 PDF")
+* [PDF of MFP 1](files/DECO3500_Prototype "MFP 1 PDF")
+* [PDF of MFP 2](files/Abis_prototype "MFP 2 PDF")
