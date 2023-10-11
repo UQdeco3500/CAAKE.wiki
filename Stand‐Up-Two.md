@@ -3,7 +3,7 @@ This page contains information of the state of the project as of the second stan
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
-## What We've Done
+## [What We've Done](www.google.com)
 ### Direction of Project
 - Have since decided a direction to focus on for the project
   - Focusing on making our users feel connected whilst being away from each other through subtle interactions
