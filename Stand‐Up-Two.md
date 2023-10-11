@@ -1,5 +1,5 @@
 # State of the Project
-This page contains information of the state of the project as of the second stand-up (October 11th 2023), along with key outcomes and action items.
+This page contains information of the state of the project as of the second stand-up (October 12th 2023), along with key outcomes and action items.
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
