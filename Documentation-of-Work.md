@@ -1,4 +1,4 @@
-__This page details the entire journey of Framilia, including interviews, conceptual designs, evaluations and prototypes.__
+**This page details the entire journey of Framilia, including interviews, conceptual designs, evaluations and prototypes.**
 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
@@ -424,6 +424,8 @@ Raw data: Something that can help me feel satisfied when calling them, not just 
 Raw data: feeling of powerlessness due to the screen " image and senses are not enough" ->Providing more perspective than just the one-way screen.
 
 ## Narrow the Target Audience
+After learning more about the values and the types of users within the target audience of international students and their parents, we identified some key values that our target audience have, whilst identifying ones that we want to target (in other words, if they don't have these values, we don't intend to design for them).
+
 International university students and their parents but..
 -those who desire to connect with their parents but find it difficult to -> This means that we are not necessarily focusing on those who have bad relationships with their parents.
 -seek for more of an emotional connection through the distance.
@@ -441,6 +443,12 @@ After analyzing the data from the interviews, we managed to extract a few key co
 * possible space for non-verbal cues -> subtle interaction, body language / physical affection.
 * parents sometimes feel neglected, and the student isn't initiating contact, lack of contact -> encourage users to talk to each other, anthropomorphism the application interaction (virtual child), give mutual understanding/make them aware that they care about each other.
 * desire for a more physical, tangible experience -> physical artifacts/potential wearables, furniture (lamp, smart tv etc.), focus on physical senses (touch, smell, hear, feel, taste).
+
+# Concept Iteration One
+Our initial research and interviews gathered lots of interesting information, and we identified that the emotional connection between these users can be improved, so we set out to design a more meaningful way for these people to communicate and interact with each other. Conceptual mockups using Figma were created to visualise our concept. **link to prototyping AND EXPLAIN CONCEPT HERE**
+
+# Concept Pivot
+After feedback from the tutors and further discussion within the team, we decided that trying to enhance current communication methods would be difficult and left little room for innovation, so we pivoted our concept to focus more on the ideas of asynchronous communication and subtle interactions - as we already had research to support this approach, as well as insights from users that shared pain points such as difficulty making time for each other due to time difference and clashing schedules.
 
 # Asynchronous Communication Scenario Based Interviews
 To find out if users can connect emotionally through asynchronous communication
