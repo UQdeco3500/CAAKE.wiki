@@ -629,4 +629,12 @@ By creating these scenarios, we gain a better understanding of different user ex
 After feedback from the tutors and further discussion within the team, we decided that trying to enhance current communication methods would be difficult and left little room for innovation, so we pivoted our concept to focus more on the ideas of asynchronous communication and subtle interactions. This was acceptable as we already had research to support this approach, as well as insights from users that shared pain points such as difficulty making time for each other due to time difference and clashing schedules.
 
 # Concept Iteration Two
-After team discussion, we decided to go for a more novel approach of a physical device that 
+After team discussion, we decided to go for a more novel approach of a physical device that **INSERT CONCEPT HERE**
+
+# Initial Concept Designs
+
+# Prototype Building
+
+# Evaluations
+
+# Final Concept Iteration
