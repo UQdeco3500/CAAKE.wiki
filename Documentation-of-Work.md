@@ -447,11 +447,8 @@ After analyzing the data from the interviews, we managed to extract a few key co
 # Concept Iteration One
 Our initial research and interviews gathered lots of interesting information, and we identified that the emotional connection between these users can be improved, so we set out to design a more meaningful way for these people to communicate and interact with each other. Conceptual mockups using Figma were created to visualise our concept. **link to prototyping AND EXPLAIN CONCEPT HERE**
 
-# Concept Pivot
-After feedback from the tutors and further discussion within the team, we decided that trying to enhance current communication methods would be difficult and left little room for innovation, so we pivoted our concept to focus more on the ideas of asynchronous communication and subtle interactions. This was acceptable as we already had research to support this approach, as well as insights from users that shared pain points such as difficulty making time for each other due to time difference and clashing schedules.
-
 # Asynchronous Communication Scenario Based Interviews
-The purpose of this next round of interviews with our users was to find out if they can connect emotionally through asynchronous communication, and in what forms.
+We wanted to explore the effectiveness of asynchronous communication, and whether that could be a viable method of connecting, so the purpose of this next round of interviews with our users was to find out if they can connect emotionally through asynchronous communication, and in what forms.
 
 ## Research Questions
 1. does using this system actually achieve our project goal? -> do users connect more meaningfully with the addition of asynchronous communication
@@ -591,12 +588,10 @@ Q5. Yes, I believe it would improve our relationships. These scenarios would add
 # Scenario Based Interviews Analysis
 **INSERT ANALYSIS HERE**
 
-# Concept Iteration Two
-**INSERT SECOND ITERATION OF CONCEPT THAT LED TO THE SCENARIOS**
-so now that we know asynchronous is good blah blah blah
-
 # Scenarios
 Scenarios are a powerful tool to illustrate motivations and further understand our target users based on our findings from previous interviews. This will ensure that our design is user-centric whilst offering context for our design decisions. Thus, we can gain a clearer understanding of the challenges and motivations our target users can face.
+
+As we were still unsure of which direction to go 
 
 ## Current Approaches
 
@@ -617,7 +612,6 @@ Yuyue, a Chinese international student studying at the University of Queensland,
 **POV of a Parent:**
 Hua is a parent of an international student whose only child is studying abroad, and although he is very supportive of his daughter venturing out and living on her own in another country, he still can't help worrying about how his daughter is faring, whether she is in trouble, or whether she has encountered any other special problems in her life or in her health. Although he doesn't want to be the kind of parent who keeps an eye on his child at all times and interrupts his child's studies, he still wants to know how his child is doing. He is not very proficient in operating different mobile applications, but his daughter recommended he use this digital photo frame application to view the photos posted by his children and to discover his daughter's daily routine. This way, he doesn't have to be concerned about his daughter's difficulties, and he can start a conversation with her about the photos, which will enhance the relationship between the two of them.
 
-
 ## Scenario Two - Physical Approach
 By investigating these scenarios, we gain a better understanding of different user experience our concept needs to accomodate for in our system. Compared to interview results, scenarios allows us to emphasise user-centric focus for our design process and as well as addressing possible real-world challenges faced by our primary users.
 
@@ -630,3 +624,9 @@ Anna is a single parent mum that constantly communicates with her daughter. She 
 Anna also has a busy schedule due to work meetings and schedules which makes synchronous communication really difficult except for her days off but her and her daughter’s schedule doesn’t always match up which makes her feel sad when she’s at home alone missing her daughter. One night after work, Anna receives an unexpected message from her daughter which is a photo of them travelling together in Japan. The surprise brightens her night despite her busy and tiring day from work. Her daughter introduces an app with an accompanying interactive artefact which she is excited to try out as she hopes to feel more connected when she’s home alone missing her child.
 
 By creating these scenarios, we gain a better understanding of different user experience our concept needs to accomodate for in our system. Compared to interview results, scenarios allows us to emphasise user-centric focus for our design process and as well as addressing possible real-world challenges faced by our primary users.
+
+# Concept Pivot
+After feedback from the tutors and further discussion within the team, we decided that trying to enhance current communication methods would be difficult and left little room for innovation, so we pivoted our concept to focus more on the ideas of asynchronous communication and subtle interactions. This was acceptable as we already had research to support this approach, as well as insights from users that shared pain points such as difficulty making time for each other due to time difference and clashing schedules.
+
+# Concept Iteration Two
+After team discussion, we decided to go for a more novel approach of a physical device that 
