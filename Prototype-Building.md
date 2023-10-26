@@ -1,4 +1,4 @@
-#DIGITAL
+# DIGITAL
 
 ## Building Decision
 
@@ -74,7 +74,7 @@ shareGrid Function:
 * If there are no images, it displays an alert with the message 'Please add more than one image to share.'
 
 
-# PHYSICAL:
+# PHYSICAL
 
 The inspiration for the physical prototype was drawn from youtube tutorials that explains the essential theory + equipment required for a functional holographic frame. The core principle involves reflecting the phone screen from a tilted glass screen supported by cardboard. The prototype materials were sourced from Officeowkrs, including glass(from a picture frame), thick paper, and glue. The phone size was measured to determine the dimensions needed for the cardboard prototype and was adjusted accordingly. Below is a snapshot of the cardboard and the glass
 
