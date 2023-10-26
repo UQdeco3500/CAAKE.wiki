@@ -2,7 +2,7 @@ DIGITAL: SAM (+ JOLO)
 
 PHYSICAL: CHAI
 
-
+Based on the outcome produced in the high fidelity prototype, our companion app code based prototype was generated to help visualise the actual app, as well as evaluate the effectiveness of all the actual interactions and how well they align with our project goals. The companion app consists of all of our MVP features, enough to portray the overall process of collecting images and sending it through to the Framilia (holo frame). The stylings were made exactly like our high fidelity prototype.
 
 First of all, we set up all dependencies needed in our project based on our high fidelity prototype.
 
