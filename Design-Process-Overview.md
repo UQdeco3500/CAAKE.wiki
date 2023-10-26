@@ -46,10 +46,10 @@ Scenario based evaluations were carried out to test these prototypes, gather our
 ## Design Iterations
 Based on feedback the prototype was iterated upon, which led to the form of the current prototype.
 
-| Member | Contributions |
-| ---- | ---- | 
-| Chaitanya (Chai) Dasi Luanzon | insert contributions here |
-| Abigail Borromeo | insert contributions here |
-| Aditya (Samuel) Hadinata | insert contributions here |
-| Kaixin (Cindy) Lin | insert contributions here |
-| Enoe (Jolo) Gapusan | insert contributions here |
+| Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
+| ------ | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
+| Chaitanya (Chai) Dasi Luanzon | |
+| Abigail Borromeo |  |
+| Aditya (Samuel) Hadinata |  |
+| Kaixin (Cindy) Lin |  |
+| Enoe (Jolo) Gapusan | X |
