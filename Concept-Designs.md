@@ -17,15 +17,19 @@ https://www.figma.com/file/SlROFcUleNGajifj4pbdEW/3500-design-sketch---holo-appl
 Based on the sketches, we kept the login and registration pages, but added relevant details and aesthetics.
 
 <img width="437" alt="Screen Shot 2023-10-26 at 10 29 01 AM" src="https://github.com/UQdeco3500/CAAKE/assets/88019278/17381ced-bd9d-4c20-94c0-87b4e5455eb3">
+
 We have converted the page where the albums are displayed into a page where they can be sent, and the user can select the album to send it to. In addition, in the upper right corner, there is a plane streak, which is a number representing the number of days of interaction with other users, and we believe that this can be a motivation for the user to frequently engage in the use of our software to a certain extent.
 
 <img width="195" alt="Screen Shot 2023-10-26 at 10 39 17 AM" src="https://github.com/UQdeco3500/CAAKE/assets/88019278/073e170d-2129-4ec5-9fbc-a7d415e7f5ce">
+
 Create function for new album
 
 <img width="395" alt="Screen Shot 2023-10-26 at 10 40 08 AM" src="https://github.com/UQdeco3500/CAAKE/assets/88019278/8b42f7a0-7244-499b-816a-9eed91033eb3">
+
 Reviewing photos, and users can add an individual image in this interface.
 
 <img width="471" alt="Screen Shot 2023-10-26 at 10 43 07 AM" src="https://github.com/UQdeco3500/CAAKE/assets/88019278/2e64e3bc-5ad8-451c-bd7d-6d6adb86af6b">
+
 Users can upload images from their local device, take a photo, or upload it from their local gallery.
 
 
