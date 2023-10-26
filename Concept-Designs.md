@@ -39,4 +39,17 @@ In terms of the colour choices for our application, we used the findings from th
 This was based on the colours that people associated with conversing with friends and family.
 
 ## PHYSICAL
-CHAI
+The primary objective of the physical prototype is to incorporate an artefact within the user's home space to provide a tangible communication experience. As a group, various ideas were brainstormed such as considerations for an interactive cube or wheel with a digital screen in a unique shape. Another concept involved a notification tree with colour-changing leaves and an integrated screen. However, the team recognised that basing the design on themes like plants or trees might not resonate with the users at all and could lead to visual clutter due to the clashing visual elements. Below is a sketch of some of the ideas mentioned.
+
+
+<img width="486" alt="Screenshot 2023-10-27 at 9 02 11 am" src="https://github.com/UQdeco3500/CAAKE/assets/110017386/5b36eb22-2066-4d6f-b671-07bbe61aa010">
+
+
+Subsequently, the team decided to pursue a 3D holographic view for the physical prototype, aiming to provide an immersive and innovative solution for users. The low-fidelity prototype, as shown below is a box with a glass that projects the holographic features from a screen.
+
+After several iterations, the team settled on a product name called “Framilia”, derived from three words: Frame, Philia (meaning “affectionate love” in Greek), and Familia. Users can upload and select images and videos from their device and will be displayed on the Framilia to create an engaging and visually captivating way to share memories.
+
+The prototype went through testing to better cater the needs of stakeholders which was further discussed in the “Prototype Building” section of this wiki.
+
+<img width="880" alt="Screenshot 2023-10-27 at 9 03 25 am" src="https://github.com/UQdeco3500/CAAKE/assets/110017386/0a2be7df-5347-4192-96a9-644a399408d8">
+
