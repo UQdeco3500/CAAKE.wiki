@@ -42,8 +42,8 @@ As seen above. a design opportunity was identified to enhance the emotional conn
 # Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
 | ------ | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
-| Chaitanya (Chai) Dasi Luanzon | |
-| Abigail Borromeo |  |
+| Chaitanya (Chai) Dasi Luanzon |  | X | X |  | X | X |  |
+| Abigail Borromeo |  | X | X | X | X | X |  |
 | Aditya (Samuel) Hadinata |  | X | X | X |  | X |  |
-| Kaixin (Cindy) Lin |  |
+| Kaixin (Cindy) Lin |  | X | X |  | X | | X |
 | Enoe (Jolo) Gapusan | X | X | X |  |  | X |  |
