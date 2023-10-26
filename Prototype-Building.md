@@ -42,14 +42,14 @@ takePicture Function:
 * It checks if the cameraRef (a reference to the camera component) is available.
 * If the camera reference is available, it captures a picture using the takePictureAsync method.
 * The captured image data is stored in the data variable.
-* It adds the new image data to the imageList array, indicating that it's of type 'camera' and providing the URI.
+* It adds the new image data to the imageList array, indicating that it is of type 'camera' and providing the URI.
 * It sets the imageList state with the updated array.
 * It also sets the isPictureTaken state to true, and displays an alert to indicate that the image has been added.
 
 pickImage Function:
 * This function allows users to select an image from the device's gallery.
 * It uses the ImagePicker library's launchImageLibraryAsync method to open the gallery.
-* If the user selects an image (not canceled), it adds the selected image data to the imageList array, indicating that it's of type 'gallery' and providing the URI.
+* If the user selects an image (not canceled), it adds the selected image data to the imageList array, indicating that it is of type 'gallery' and providing the URI.
 * It sets the imageList state with the updated array.
 * If the user cancels the selection such as showing a message or taking no action.
 
@@ -70,6 +70,25 @@ shareGrid Function:
 * It checks if there are images in the imageList (length is greater than 0).
 * If there are images, it displays an alert with the message 'Images sent successfully.'
 * If there are no images, it displays an alert with the message 'Please add more than one image to share.'
+
+## Rendering
+
+Camera Interface:
+* If isCameraOpen is true, it renders the camera interface using the <Camera> component.
+* Buttons for toggling between the front and back camera (icon={'retweet'}), and for toggling the flash (icon={'flash'}).
+* Inside the camera view, it checks if an image is available. If there is an image, it displays it along with buttons for retaking the picture and saving it. If there is no image, it displays a button for taking a picture.
+
+Closing the Camera:
+* At the bottom of the camera interface, there is a "CLOSE" button. When clicked, it triggers the closeCamera function to close the camera and return to the gallery view.
+
+Gallery View:
+* If isCameraOpen is false, it renders the gallery view using a <SafeAreaView>.
+* It contains a header with a "Back" button, allowing the user to navigate back to the camera interface.
+* The main content of the gallery view consists of a Carousel, which displays the images in a scrollable view.
+* It uses the FlatList to display images in a grid format with 3 columns and 3 rows.
+* The user can scroll through the images, and there is a pagination component to indicate the current position.
+* At the bottom of the gallery view, there is a "Share Gallery" button. Clicking this button triggers the shareGrid function to share the gallery, with a corresponding alert message.
+* Below the "Share Gallery" button, there is a view that can be opened by clicking the "plus-square" icon. The view contains options for selecting images from the gallery or opening the camera interface.
 
 
 # PHYSICAL
