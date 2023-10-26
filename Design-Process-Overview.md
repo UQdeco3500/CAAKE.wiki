@@ -48,8 +48,8 @@ Based on feedback the prototype was iterated upon, which led to the form of the 
 
 | Member | Contributions |
 | ---- | ---- | 
-| Chaitanya (Chai) Dasi Luanzon | test |
-| Chaitanya (Chai) Dasi Luanzon | test |
-| Chaitanya (Chai) Dasi Luanzon | test |
-| Chaitanya (Chai) Dasi Luanzon | test |
-| Chaitanya (Chai) Dasi Luanzon | test |
+| Chaitanya (Chai) Dasi Luanzon | insert contributions here |
+| Abigail Borromeo | insert contributions here |
+| Aditya (Samuel) Hadinata | insert contributions here |
+| Kaixin (Cindy) Lin | insert contributions here |
+| Enoe (Jolo) Gapusan | insert contributions here |
