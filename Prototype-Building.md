@@ -90,6 +90,9 @@ Gallery View:
 * At the bottom of the gallery view, there is a "Share Gallery" button. Clicking this button triggers the shareGrid function to share the gallery, with a corresponding alert message.
 * Below the "Share Gallery" button, there is a view that can be opened by clicking the "plus-square" icon. The view contains options for selecting images from the gallery or opening the camera interface.
 
+## Implementing navigation
+
+## Styling
 
 # PHYSICAL
 
