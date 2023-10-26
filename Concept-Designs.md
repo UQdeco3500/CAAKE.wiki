@@ -1,4 +1,4 @@
-DIGITAL:
+## DIGITAL
 ![image](https://github.com/UQdeco3500/CAAKE/assets/88019278/64cce678-f2dc-4de8-8c92-cba0c3c1002f)
 Login in page: It is essential to enter specific credentials to access the application, however users can be assisted in logging in by accessing a third party channel.
 
@@ -32,5 +32,11 @@ Reviewing photos, and users can add an individual image in this interface.
 
 Users can upload images from their local device, take a photo, or upload it from their local gallery.
 
+#### STYLING CHOICES
+In terms of the colour choices for our application, we used the findings from the study _'The Colour of Nostalgia'_ to decide our colour palette. (https://issuu.com/up905647/docs/the_colour_of_nostalgia#:~:text=Warm,most%20nostalgic%20to%20the%20respondents.) 
+<img width="900" alt="image" src="https://github.com/UQdeco3500/CAAKE/assets/89570658/75da742b-d4f3-4e6a-b747-269ad7cfc44e">
+> 
+This was based on the colours that people associated with conversing with friends and family.
 
-PHYSICAL: CHAI
+## PHYSICAL
+CHAI
