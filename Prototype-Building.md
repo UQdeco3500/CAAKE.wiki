@@ -71,7 +71,7 @@ shareGrid Function:
 * If there are images, it displays an alert with the message 'Images sent successfully.'
 * If there are no images, it displays an alert with the message 'Please add more than one image to share.'
 
-## Rendering
+### Rendering
 
 Camera Interface:
 * If isCameraOpen is true, it renders the camera interface using the <Camera> component.
