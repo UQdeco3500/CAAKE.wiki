@@ -94,9 +94,9 @@ Gallery View:
 
 Firstly, Importing Navigation Dependencies such as @react-navigation library and include components like createStackNavigator, NavigationContainer, and other relevant elements. We divided the app into 3 main screens which are ProfileScreen, HomeScreen, and PhoneCamera. Each screen represents a unique page or view in our app. 
 
-Secondly, we are using the createStackNavigator function to create stacks for the screens. Each stack represents a set of screens that can be navigated within a specific flow. The top NavigationContainer component is wrapped around the app. This container holds the navigation state and provides the context for navigation throughout the app. 
+Moreover, we are using the createStackNavigator function to create stacks for the screens. Each stack represents a set of screens that can be navigated within a specific flow. The top NavigationContainer component is wrapped around the app. This container holds the navigation state and provides the context for navigation throughout the app. 
 
-Lastly, to navigate from one screen to another, we are using navigation actions. For example, navigation.navigate('ScreenName') action within a screen's component to move to another screen.
+Finally, to navigate from one screen to another, we are using navigation actions. For example, navigation.navigate('ScreenName') action within a screen's component to move to another screen.
 
 ### Styling
 
