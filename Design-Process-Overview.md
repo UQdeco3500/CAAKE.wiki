@@ -30,8 +30,16 @@ This physical device has an accompanying mobile application, which allows users 
 # Process
 Once we identified the problem space that we wanted to in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications that could be relevant to our problem space) and user interviews (gathering information and insights about how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
 
-![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d){width: 10}
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d)
+_Figure 1: Domain research instance - research was conducted into an existing study around long distance relationships, and using aesthetic nostalgic design to communicate emotions._
 
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/926488a1-c068-49f6-9087-d6c64aab1f8e)
+_Figure 2: Design opportunity, with links to user insights from the interviews to justify a particular aspect's inclusion as a design opportunity._
+
+As seen above. a design opportunity was identified to enhance the emotional connection between international students and their parents.
+
+
+# Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
 | ------ | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 | Chaitanya (Chai) Dasi Luanzon | |
