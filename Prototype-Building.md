@@ -20,6 +20,63 @@ We choose to code with React Native because it is well-suited for rapid prototyp
 
 {Carousel} and {Pagination}: We are using a carousel to store the image taken or chosen and display the images in a scrollable container. The Pagination component is used to indicate the current position within the carousel.
 
+### Initialising functions
+
+openCamera Function:
+* This function is triggered when you want to open the device's camera.
+* It sets the state variable isCameraOpen to true, indicating that the camera is now open.
+
+closeCamera Function:
+* This function is used to close the camera.
+* It sets the state variable isCameraOpen to false, indicating that the camera is closed.
+saveImage Function:
+* This function is responsible for saving an image to the device's gallery.
+* It checks if an image is available (stored in the image state variable).
+* If an image is available, it uses the MediaLibrary to create and save the image as an asset in the gallery.
+* It also displays an alert message, notifying the user that the picture has been saved.
+* Finally, it sets the image state to null.
+
+takePicture Function:
+* This function is used for capturing a picture using the device's camera.
+* It checks if the cameraRef (a reference to the camera component) is available.
+* If the camera reference is available, it captures a picture using the takePictureAsync method.
+* The captured image data is stored in the data variable.
+* It adds the new image data to the imageList array, indicating that it's of type 'camera' and providing the URI.
+* It sets the imageList state with the updated array.
+* It also sets the isPictureTaken state to true, and displays an alert to indicate that the image has been added.
+* If an error occurs during the process, it can catch and log it.
+
+pickImage Function:
+* This function allows users to select an image from the device's gallery.
+* It uses the ImagePicker library's launchImageLibraryAsync method to open the gallery.
+* If the user selects an image (not canceled), it adds the selected image data to the imageList array, indicating that it's of type 'gallery' and providing the URI.
+* It sets the imageList state with the updated array.
+* If the user cancels the selection, you can handle this case, such as showing a message or taking no action.
+
+toggleFlash Function:
+* This function is used to turn on and off the camera flash.
+* It checks the current flash mode (flash) and toggles it between on and off.
+* It sets the new flash mode using the setFlash function.
+* It also displays an alert to inform the user of the flash mode change.
+
+
+chunk Function:
+* This function is used to split an array into smaller chunks of a specified size.
+* It takes an array and the size of each chunk as parameters.
+* It iterates through the input array and creates smaller arrays (chunks) of the specified size.
+* It returns an array of these smaller chunks.
+
+
+shareGrid Function:
+* This function is used to share the gallery, indicating that images have been sent successfully.
+* It checks if there are images in the imageList (length is greater than 0).
+* If there are images, it displays an alert with the message 'Images sent successfully.'
+* If there are no images, it displays an alert with the message 'Please add more than one image to share.'
+
+
+
+
+
 ## PHYSICAL:
 
 The inspiration for the physical prototype was drawn from youtube tutorials that explains the essential theory + equipment required for a functional holographic frame. The core principle involves reflecting the phone screen from a tilted glass screen supported by cardboard. The prototype materials were sourced from Officeowkrs, including glass(from a picture frame), thick paper, and glue. The phone size was measured to determine the dimensions needed for the cardboard prototype and was adjusted accordingly. Below is a snapshot of the cardboard and the glass
