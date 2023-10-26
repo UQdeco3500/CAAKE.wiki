@@ -8,7 +8,7 @@ We choose to code with React Native because it is well-suited for rapid prototyp
 
 ## Production Stage
 
-### Setting up dependencies
+### Setting Up Dependencies
 
 { useRef, useState, useContext }: useRef is used to create mutable references to components and their properties. In our code, we use it to create a reference to the camera component (cameraRef). useState is used to declare and manage state variables within our components. such as whether the camera is open, if a picture has been taken, and many more. useContext is used used for managing shared data and application state.
 
@@ -20,7 +20,7 @@ We choose to code with React Native because it is well-suited for rapid prototyp
 
 {Carousel} and {Pagination}: We are using a carousel to store the image taken or chosen and display the images in a scrollable container. The Pagination component is used to indicate the current position within the carousel.
 
-### Initialising functions
+### Initialising Functions
 
 openCamera Function:
 * This function is triggered when you want to open the device's camera.
@@ -90,7 +90,7 @@ Gallery View:
 * At the bottom of the gallery view, there is a "Share Gallery" button. Clicking this button triggers the shareGrid function to share the gallery, with a corresponding alert message.
 * Below the "Share Gallery" button, there is a view that can be opened by clicking the "plus-square" icon. The view contains options for selecting images from the gallery or opening the camera interface.
 
-### Implementing navigation
+### Implementing Navigation
 
 Firstly, Importing Navigation Dependencies such as @react-navigation library and include components like createStackNavigator, NavigationContainer, and other relevant elements. We divided the app into 3 main screens which are ProfileScreen, HomeScreen, and PhoneCamera. Each screen represents a unique page or view in our app. 
 
