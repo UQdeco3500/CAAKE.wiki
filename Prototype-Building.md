@@ -29,6 +29,7 @@ openCamera Function:
 closeCamera Function:
 * This function is used to close the camera.
 * It sets the state variable isCameraOpen to false, indicating that the camera is closed.
+
 saveImage Function:
 * This function is responsible for saving an image to the device's gallery.
 * It checks if an image is available (stored in the image state variable).
@@ -44,14 +45,13 @@ takePicture Function:
 * It adds the new image data to the imageList array, indicating that it's of type 'camera' and providing the URI.
 * It sets the imageList state with the updated array.
 * It also sets the isPictureTaken state to true, and displays an alert to indicate that the image has been added.
-* If an error occurs during the process, it can catch and log it.
 
 pickImage Function:
 * This function allows users to select an image from the device's gallery.
 * It uses the ImagePicker library's launchImageLibraryAsync method to open the gallery.
 * If the user selects an image (not canceled), it adds the selected image data to the imageList array, indicating that it's of type 'gallery' and providing the URI.
 * It sets the imageList state with the updated array.
-* If the user cancels the selection, you can handle this case, such as showing a message or taking no action.
+* If the user cancels the selection such as showing a message or taking no action.
 
 toggleFlash Function:
 * This function is used to turn on and off the camera flash.
@@ -59,13 +59,11 @@ toggleFlash Function:
 * It sets the new flash mode using the setFlash function.
 * It also displays an alert to inform the user of the flash mode change.
 
-
 chunk Function:
 * This function is used to split an array into smaller chunks of a specified size.
 * It takes an array and the size of each chunk as parameters.
 * It iterates through the input array and creates smaller arrays (chunks) of the specified size.
 * It returns an array of these smaller chunks.
-
 
 shareGrid Function:
 * This function is used to share the gallery, indicating that images have been sent successfully.
