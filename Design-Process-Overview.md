@@ -1,5 +1,6 @@
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
-_Temporary brief to understand what's required_
+# Conference Poster & Promotional Material
+## Poster
 
-<img width="300" alt="Screenshot 2023-09-07 at 9 16 08 am" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/f5ffd80a-d627-4079-867a-edad01cc85b4">
+[FINAL_1.pdf](https://github.com/UQdeco3500/CAAKE/files/13172956/FINAL_1.pdf)
