@@ -5,6 +5,7 @@ PHYSICAL: CHAI
 
 
 First of all, we set up all dependencies needed in our project based on our high fidelity prototype.
+
 { useRef, useState, useContext }: useRef is used to create mutable references to components and their properties. In our code, we use it to create a reference to the camera component (cameraRef). useState is used to declare and manage state variables within our components. such as whether the camera is open, if a picture has been taken, and many more. useContext is used used for managing shared data and application state.
 
 { SafeAreaView }: used to ensure that our app's content is displayed within safe areas of the device's screen.
