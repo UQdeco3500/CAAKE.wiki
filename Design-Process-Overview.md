@@ -26,3 +26,30 @@ The problem space that our project explored was connecting people in long distan
 Our solution to this complex problem was to leverage asynchronous communication to create a meaningful interaction between our users, thus strengthening their emotional connection. Our concept - the **Framilia** - achieves this by displaying images that are sent by users, and by employing the use of holographic technology, introduces a more tanglible interaction and immersive experience. It is a physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
 
 This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
+
+# Process
+## Research
+We researched into how people in long-distance relationships connect and how they navigate their relationship, as well as current solutions in this domain.
+
+## User Interviews
+User interviews were conducted to understand how our users navigate this space, and their insights on how technology could be used to improve their emotional connection with their loved ones.
+
+## Concept Selection
+Using the implications from the research and interviews, we developed a concept that targeted the emotional connection of users in an asynchronous manner.
+
+## Designing and Implementing the Concept
+Initial designs were created using Figma (for the app) and sketches (for the physical prototype). These were iterated upon and implemented using React Native (app), and the physical prototype was built using cardboard.
+
+## Scenario Based Evaluations
+Scenario based evaluations were carried out to test these prototypes, gather our users’ thoughts and opinions, and identify whether our concept addressed the design opportunity effectively.
+
+## Design Iterations
+Based on feedback the prototype was iterated upon, which led to the form of the current prototype.
+
+| Member | Contributions |
+| ---- | ---- | 
+| Chaitanya (Chai) Dasi Luanzon | test |
+| Chaitanya (Chai) Dasi Luanzon | test |
+| Chaitanya (Chai) Dasi Luanzon | test |
+| Chaitanya (Chai) Dasi Luanzon | test |
+| Chaitanya (Chai) Dasi Luanzon | test |
