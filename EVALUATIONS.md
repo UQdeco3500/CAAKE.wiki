@@ -1,10 +1,10 @@
 ## Testing Plan
 
 ### What we want to know:
-Does our proposed solution (the Holo thing) actually have a lasting impact on a user's perceived emotional connection with their loved one?
+Does our proposed solution (the Holo Frame/Accompanying app) actually have a lasting impact on a user's perceived emotional connection with their loved one?
 ### How we will learn that:
-- By having our users interact with the holo and give their thoughts
-- By running them through scenarios and letting them interact and share their thoughts
+- By having our users interact with the holo and give their thoughts (Think Aloud & Interviews)
+- By running them through scenarios and letting them interact and share their thoughts (Scenario-based testing)
 - Letting them interact with the system, and not telling/showing them how they would interact (only give them context)
 
 ### Step 1
@@ -36,5 +36,32 @@ Interview Questions
 - Are there any changes you'd like to suggest? Do you have any more questions?
 
 ## Feedback
+### Child POV:
+- Communication with my parents is currently focused on social media (WeChat), basically sending messages whenever I have a moment, making voice calls or video calls if something special is going on (birthday, festival, urgent matter) or wanting to hear their voice. I think I can sense that I am being cared for when I speak to my parents.
+- Basically contact them through WeChat, and my parents message or call me every day, whenever I'm free I will answer their calls, but sometimes I don't have time for that, but I will promptly call them back. There's nothing special when communicating with them, because we talk every day, and it's become my daily routine.
+- My relationship with my parents is like an online friend, we message when there is something going on and we don't talk when there is nothing going on. Maybe it's just the way we communicate with each other. Sometimes daily routine is so ordinary that I don't feel there is anything to talk to them about, and there are exceptional times that I will call my parents to say greetings, I guess.
+
+Interview Questions conclude:
+- assist me in establishing a way of communication with my family members.
+- a physical interaction device can make up for the absence of family members to some extent, as it is more realistic than on a cell phone screen.
+- I would use it, as the physical holo artefact can exist and display photos all the time if I wanted.
+we don't need to start a topic to talk on purpose, I can saw the photos and talk in more detail about the image in WeChat with my parents.
 
 
+### Parent POV: 
+- notification required, what if i located different room with the holo frame. I want to be the first to know what my kids are sending me.
+- need agreement for receiving, if sudden appear a photo kinda feel wired
+- The voice interaction feature would be more convenient if I needed to agree to receive photos and messages from my child in a holographic frame. (Better user experiences)
+- one to many, i want my dad/mom (child's grandparents to see it too).
+- holo frame can be choose size, feel more real, just like i am keeping company with my kids.
+
+
+### More feedback (BOTH POV):
+- On the interaction interface of the application, the button to send a single photo is not found, and sometimes I only want to send one specific photo.
+- There should be a preview screen/function before uploading a photo to an album to avoid accidental touches. (don't want to accidentally send parents some embarrassing photos.
+- In the holographic frame, can there be a stop-play function or can the receiver choose the duration of the photo playback ( if it's more than one photo)
+- The retention of the album can be decided by the recipient, as the photos are fond memories with their parents and they don't want the album to be a limited-time product.
+- When browsing albums there is an option to select a specific date button, which makes it easier to navigate without having to keep scrolling to find the album I want to look at.
+- The recipient should be required to agree whether the holographic frame can play relevant photos and messages or not.
+- Whether the holographic frame can be equipped with sound, the sender selects the appropriate music for the photo and puts it together in the holographic frame, so that the receiver can feel more realistic (like just right there with you).
+- streaks feels like weak motivation. because they are my parents, we know we love each other anyway. Thus, the numbers on the plane become a countdown of days to return home.
