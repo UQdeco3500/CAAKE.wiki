@@ -50,6 +50,6 @@ Based on feedback the prototype was iterated upon, which led to the form of the 
 | ------ | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
 | Chaitanya (Chai) Dasi Luanzon | |
 | Abigail Borromeo |  |
-| Aditya (Samuel) Hadinata |  |
+| Aditya (Samuel) Hadinata |  | X | X | X |  | X |  |
 | Kaixin (Cindy) Lin |  |
 | Enoe (Jolo) Gapusan | X |
