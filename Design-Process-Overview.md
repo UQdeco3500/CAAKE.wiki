@@ -28,23 +28,9 @@ Our solution to this complex problem was to leverage asynchronous communication 
 This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
 
 # Process
-## Research
-We researched into how people in long-distance relationships connect and how they navigate their relationship, as well as current solutions in this domain.
+Once we identified the problem space that we wanted to in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications that could be relevant to our problem space) and user interviews (gathering information and insights about how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
 
-## User Interviews
-User interviews were conducted to understand how our users navigate this space, and their insights on how technology could be used to improve their emotional connection with their loved ones.
-
-## Concept Selection
-Using the implications from the research and interviews, we developed a concept that targeted the emotional connection of users in an asynchronous manner.
-
-## Designing and Implementing the Concept
-Initial designs were created using Figma (for the app) and sketches (for the physical prototype). These were iterated upon and implemented using React Native (app), and the physical prototype was built using cardboard.
-
-## Scenario Based Evaluations
-Scenario based evaluations were carried out to test these prototypes, gather our users’ thoughts and opinions, and identify whether our concept addressed the design opportunity effectively.
-
-## Design Iterations
-Based on feedback the prototype was iterated upon, which led to the form of the current prototype.
+![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d){width: 10}
 
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
 | ------ | :------: | :------: | :------: | :------: | :------: | :------: | :------: |
@@ -52,4 +38,4 @@ Based on feedback the prototype was iterated upon, which led to the form of the 
 | Abigail Borromeo |  |
 | Aditya (Samuel) Hadinata |  | X | X | X |  | X |  |
 | Kaixin (Cindy) Lin |  |
-| Enoe (Jolo) Gapusan | X |
+| Enoe (Jolo) Gapusan | X | X | X |  |  | X |  |
