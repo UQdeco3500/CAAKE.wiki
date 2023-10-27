@@ -61,7 +61,30 @@ A memory sharing application with the purpose of fostering a deeper connection a
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/0eecc268-33a6-45b3-ba78-d6cf1ea96250)
 _Figure 7: One of the design mockups to visualise the design, including annotations describing its features._
 
+## Scenario Based Interviews
+To determine if asynchronous communication is a valid method to emotionally connect users, we conducted scenario based interviews. The process for this was to provide users with various scenarios of asynchronous communication methods, and ask how they would feel and whether they could improve their emotional connection using these methods. We learnt from these interviews that asynchronous communication _can_ impact emotional connection, and also impact how users interact synchronously, which were important insights moving forward towards a solution.
 
+![CAAKE - Snippet of Scenario Based Interviews](https://github.com/UQdeco3500/CAAKE/assets/110016922/5b23c864-b198-4232-a0a8-1b5e30ffdee1)
+_Figure 8: A snippet of the testing plan for the interviews, which includes all the scenarios that we presented participants with, in various forms but in three main categories, seen above._
+
+## Concept Iteration
+After determining that asynchronous communication is a valid method of improving emotional connection, we pivoted our concept to center our this idea of 'connectedness' and using asynchronous communication to design interactions that would be possible with synchronous communication. In combination with pain points mentioning the lack of tangibility and physical experience, our new concept was as follows:
+
+A physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
+
+## Concept Designs
+From this concept, we generated designs, and using those designs, implemented the final design. The progression from design to implementation can be seen below:
+
+![CAAKE - From Design to Build - Digital Component_](https://github.com/UQdeco3500/CAAKE/assets/110016922/ff70dd5c-1a7d-44f5-a46d-6574e404bf12)
+
+![CAAKE - From Design to Build - Physical Component](https://github.com/UQdeco3500/CAAKE/assets/110016922/b011daea-48be-4c34-963d-af601f5751e4)
+_Figure 9: A comparison of the conceptual design and the implementation of the design._
+
+## Evaluation
+To evaluate our concept, we used scenario based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. Feedback included small adjustments, but the overall takeaway was that our concept did indeed present our users with a method to emotionally connect.
+
+![CAAKE - Evaluation Plan](https://github.com/UQdeco3500/CAAKE/assets/110016922/e931afe9-7227-49b3-8033-599573cd017b)
+_Figure 10: A general plan for the evaluation._
 
 # Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
