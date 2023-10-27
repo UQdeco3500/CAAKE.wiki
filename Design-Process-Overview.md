@@ -18,7 +18,12 @@ Alternatively, you can scan the QR code below (presented as a poster at the exhi
 _Figure 2: A poster of the QR code that links to the CAAKE Instagram page, containing information similar to that of the poster. This is to provide information in a more accessible form._
 
 # Prototype
-(include stuff here)
+This is the send page where users are able to pick the album and input a message to send/update the holographic frame.
+> 
+<img width="300" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/ab7e99b2-c791-4c58-89ce-9b55b7db21ec">
+When the user presses on the photo (album cover) -> navigate to this page:
+<img width="300" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/85a8a06f-eba4-46a6-abf8-4f2902cd9c45">
+> 
 
 # Summary
 ## Problem Space
