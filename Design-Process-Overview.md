@@ -48,7 +48,7 @@ As seen above, a design opportunity was identified to enhance the emotional conn
 _Figure 5: The subset of the users that our project will focus on, identified by their values - supplemented with the justification behind its inclusion._
 
 ## Concept Modelling
-Using the pain points identified in the user interviews, we conducted concept modelling - taking each pain point and generating ideas on how to best approach solving that problem. This was so we could get an isolated view on each pain point and only take into consideration the factors that contribute to that pain point, instead of trying to jump into a solution that solves several problems at once.
+Using the pain points identified in the user interviews, we conducted concept modelling - this was so we could get an isolated view on each pain point and only take into consideration the factors that contribute to that pain point, instead of trying to jump into a solution that solves several problems at once.
 
 ![CAAKE - Problems Identified](https://github.com/UQdeco3500/CAAKE/assets/110016922/98b88303-2132-4765-a117-85fb973a4735)
 _Figure 6: A map of all the pain points that our users identified, and our thoughts on how we could address each point. Note that the internet connection problem we deemed too difficult to accomodate for, which led to our scope focusing only on users with a good internet connection._
@@ -56,7 +56,7 @@ _Figure 6: A map of all the pain points that our users identified, and our thoug
 ## Concept Ideation 
 To address the concerns that our users shared surrounding this design opportunity to enhance emotional connection, an initial idea was created to enhance current communication methods: 
 
-A memory sharing application with the purpose of fostering a deeper connection and encouraging international students to communicate and connect with their parents would live abroad. The application collects user-inputted images/artefacts and collates them in a 'box' over a period of time. At a pre-determined time, users would call and use these boxes to share their experiences from the last time they talked. Users may be prompted to include a particular experience in the box, or create a certain artefact.
+A digital box that contained images collected over time and acted as a conversation starter during a video call with their parents.
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/0eecc268-33a6-45b3-ba78-d6cf1ea96250)
 _Figure 7: One of the design mockups to visualise the design, including annotations describing its features._
