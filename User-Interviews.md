@@ -2,7 +2,6 @@ This page contains all data from user interviews conducted, as well as a synthes
 
 _[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Documentation-of-Work)_
 
-# Preliminary Interviews
 ## Students
 ### Interview Questions
 1. How often do you communicate with your parents?
