@@ -66,4 +66,4 @@ Using the conceptual designs, the prototypes were built and implemented using Re
 # Prototype Evaluations
 Evaluations were carried out using scenario based interviews once again, explaining our concept to a user and providing them context for how it would be operate in an asynchronous manner, and asking follow-up questions to get their thoughts. The purpose and most important part of this evaluation is determining whether our concept has a positive impact on a user's emotional connection, and also whether the system is one that they would be interested in using and would use in combination with their current communication methods. The details of our evaluations can be found on the [Prototype Evaluations wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Prototype-Evaluations)
 
-# Final Concept Iteration
+The results of the evaluation were generally positive, and confirmed that our design did indeed enhance the emotional connection between our users, by using asynchronous communication.
