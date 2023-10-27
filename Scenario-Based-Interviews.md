@@ -1,4 +1,3 @@
-# Asynchronous Communication Scenario Based Interviews
 Purpose: to find out if users can connect emotionally through asynchronous communication
 
 _[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Documentation-of-Work)_
