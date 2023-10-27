@@ -18,11 +18,11 @@ In order for us to ideate on potential avenues and solutions that are justified,
 After learning more about the values and the types of users within the target audience of international students and their parents, we identified some key values that our target audience have, whilst identifying ones that we want to target (in other words, if they don't have these values, we don't intend to design for them).
 
 International university students and their parents but..
--those who desire to connect with their parents but find it difficult to -> This means that we are not necessarily focusing on those who have bad relationships with their parents.
--seek for more of an emotional connection through the distance.
--most value communication with their parents -> weekly basis or more.
--always get busy with their university life.
--value their independence.
+* those who desire to connect with their parents but find it difficult to -> This means that we are not necessarily focusing on those who have bad relationships with their parents.
+* seek for more of an emotional connection through the distance.
+* most value communication with their parents -> weekly basis or more.
+* always get busy with their university life.
+* value their independence.
 
 # Conceptual Modelling
 Using the pain points identified from the interviews and the insights from the desk research, we discussed ways to address each pain point (in isolation). It was important to think about the best way to address each pain point, instead of jumping ahead and thinking about a solution that can solve as many problems as possible. Find below a list of problems that we identified, and possible ways to address those problems:
