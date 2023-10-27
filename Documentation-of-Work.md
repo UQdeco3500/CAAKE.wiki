@@ -99,16 +99,16 @@ The process for this interview was to explain to the participant a number of asy
 All of the asynchronous methods used and a complete synthesisi of the results of these interviews can be found in the [Scenario Based Interviews wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Scenario-Based-Interviews)
 
 ## Analysis
-The biggest takeaway is that despite the communication being of asynchronous nature, users are still interested and believe they would have a meaningful emotional response to interacting with these systems. In fact, some believed that the more 'personal nature' of some of the asynchronous methods would actually be preferable than traditional communication methods to convey emotions, which is also interesting. Another interesting insight that we did not consider is that using these asynchronous methods can also serve as a conversation starter for when users interact synchronously. This led us to believe that our focus for this project should be towards asynchronous communication, as it is more effective in conveying emotions, and eliciting an emotional response compared to synchronous communication.
+The biggest takeaway is that despite the communication being of asynchronous nature, users are still interested and believe they would have a meaningful emotional response to interacting with these systems. In fact, some believed that the more 'personal nature' of some of the asynchronous methods would actually be preferable than traditional communication methods to convey emotions, which is also interesting. Another interesting insight that we did not consider is that using these asynchronous methods can also serve as a conversation starter for when users interact synchronously. These interviews validated the option of using asynchronous communication, and was another option that we could go to when we solidifed a concept.
 
 # Scenarios
 Scenarios are a powerful tool to illustrate motivations and further understand our target users based on our findings from previous interviews. This will ensure that our design is user-centric whilst offering context for our design decisions. Thus, we can gain a clearer understanding of the challenges and motivations our target users can face.
 
-As we were still unsure of which direction to go 
+As we were still unsure of which direction to go, scenarios were created to better understand the use case of potential solutions, which may help with the decision making process.
 
 ## Current Approaches
 
-There are currently two different approach for our system:
+There are currently two different approaches for our system:
 
 1. Digital → In the realm of current technological solutions, a system that approaches the power of synchronous communication digitally where physical presence is not required for meaningful interactions. Can enhanced interactions such as messaging apps and video calls be sufficient to enhance these emotional connection? 
 _Example Approach:_ A digital box that can be opened whilst on video call to help initiate conversations during the call. For more details visit: [Medium Fidelity Prototypes](https://github.com/UQdeco3500/CAAKE/wiki/Prototyping#medium-fidelity-prototypes)
@@ -142,12 +142,17 @@ By creating these scenarios, we gain a better understanding of different user ex
 After feedback from the tutors and further discussion within the team, we decided that trying to enhance current communication methods would be difficult and left little room for innovation, so we pivoted our concept to focus more on the ideas of asynchronous communication and subtle interactions. This was acceptable as we already had research to support this approach, as well as insights from users that shared pain points such as difficulty making time for each other due to time difference and clashing schedules.
 
 # Concept Iteration Two
-After team discussion, we decided to go for a more novel approach of a physical device that **INSERT CONCEPT HERE**
+After team discussion, we decided to go for a more novel approach of a physical device that leverages asynchronous communication to enhance the emotional connection. It's a physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
+
+This would come with an accompanying mobile application that allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
 
 # Initial Concept Designs
+Initial concept designs were created, before implementation, to gather team feedback and provide direction for implementation. The details of these can be found in the [Initial Concept Design wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Concept-Designs)
 
 # Prototype Building
+Using the conceptual designs, the prototypes were built and implemented using React Native (digital) and cardboard (physical). The details of these can be found in the [Prototype Building wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Prototype-Building)
 
-# Evaluations
+# Prototype Evaluations
+Evaluations were carried out using scenario based interviews once again, explaining our concept to a user and providing them context for how it would be operate in an asynchronous manner, and asking follow-up questions to get their thoughts. The purpose and most important part of this evaluation is determining whether our concept has a positive impact on a user's emotional connection, and also whether the system is one that they would be interested in using and would use in combination with their current communication methods. The details of our evaluations can be found on the [Prototype Evaluations wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Prototype-Evaluations)
 
 # Final Concept Iteration
