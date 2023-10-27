@@ -333,11 +333,15 @@ _[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Docume
 
 ## Analysis
 Below are some of the implications and common pain points that were shared from the results of the user interviews.
-* facilitate more meaningful & intentional meetings + connection -> scheduling
-* many struggle with clashing (time difference) schedules when calling each other, more specifically unplanned calls/interactions -> limiting users' access based on the time/day --- users have to access at the same time to use it, scheduling/planning aspect -- where users have to agree on a set time/date to interact and A band that indicates availability status of users.
-* many struggle with a bad internet connection, however, it is difficult to fix, will assume users have good internet connection (outside of scope).
-* current forms of communication lack emotional connection, lack of depth in conversations -> conversational prompts, creation of/using images/videos artefacts, images with voice messages, if someone don't want to film a video and weekly wrap-up.
-* possible space for non-verbal cues -> subtle interaction, body language / physical affection.
-* parents sometimes feel neglected, and the student isn't initiating contact, lack of contact -> encourage users to talk to each other, anthropomorphism the application interaction (virtual child), give mutual understanding/make them aware that they care about each other.
-* desire for a more physical, tangible experience -> physical artifacts/potential wearables, furniture (lamp, smart tv etc.), focus on physical senses (touch, smell, hear, feel, taste).
+
+Raw data: Sometimes difficult to tell what they are actually feeling or thinking about. -> Users are seeking for an emotional connection with each other.  More, users want a more meaningful emotional connection rather than just a small talk.
+
+Raw data: issues with internet connection -> Because of the inconvenience of the internet, users want to seek another way to connect. A way to connect with their parents that does not require an internet connection. For example, incorporating a physical component.
+
+Raw data: Most people find it difficult to find time to call their parents due to being busy with uni and conflicting schedules with their parents -> A way to schedule time with each other to call.
+
+Raw data: Something that can help me feel satisfied when calling them, not just talking or seeing each other -> Most communication is sporadic and consists of small talk and there is an opportunity for more intentional meetings for better quality time spent.
+
+Raw data: feeling of powerlessness due to the screen " image and senses are not enough" ->Providing more perspective than just the one-way screen.
+
 
