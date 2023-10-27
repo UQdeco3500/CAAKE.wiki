@@ -5,6 +5,7 @@ _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 Download the PDF here: [CAAKE_Conference_Poster.pdf](https://github.com/UQdeco3500/CAAKE/files/13172964/CAAKE_Conference_Poster.pdf)
 
 ![CAAKE_Conference_Poster](https://github.com/UQdeco3500/CAAKE/assets/110016922/83492325-efba-4cca-9b8e-9b0aa66f7c94)
+_Figure 1: Conference Poster that encapsulates our entire project - Framilia._
 
 ## Promotional Material
 Given that our target audience includes people that live in different countries, we felt that it would be appropriate that the promotional material is of a format that can reach these people effectively - hence a social media presence, in the form of an Instagram page. The page includes information on the team, the concept, the problems this concept solves and the overall process to reach the final iteration of the prototype. Additionally, unlike physical promotional materials, this account and its contents can remain on the Instagram page for easy access should any be interested.
@@ -14,6 +15,7 @@ Given that our target audience includes people that live in different countries,
 Alternatively, you can scan the QR code below (presented as a poster at the exhibit)
 
 ![CAAKE_IG_QR](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf27ef26-7a9b-4fb2-8f22-2a3cc78530a9)
+_Figure 2: A poster of the QR code that links to the CAAKE Instagram page, containing information similar to that of the poster. This is to provide information in a more accessible form._
 
 # Prototype
 (include stuff here)
@@ -28,16 +30,28 @@ Our solution to this complex problem was to leverage asynchronous communication 
 This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
 
 # Process
+_The following images are taken from our team Miro board, which can be found here: https://miro.com/app/board/uXjVMq36nQ8=/?share_link_id=807156565600_
+
 ## Domain Exploration
 Once we identified the problem space that we wanted to in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications that could be relevant to our problem space) and user interviews (gathering information and insights about how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d)
-_Figure 1: Domain research instance - research was conducted into an existing study around long distance relationships, and using aesthetic nostalgic design to communicate emotions._
+_Figure 3: Domain research instance - research was conducted into an existing study around long distance relationships, and using aesthetic nostalgic design to communicate emotions._
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/926488a1-c068-49f6-9087-d6c64aab1f8e)
-_Figure 2: Design opportunity, with links to user insights from the interviews to justify a particular aspect's inclusion as a design opportunity._
+_Figure 4: Design opportunity, with links to user insights from the interviews to justify a particular aspect's inclusion as a design opportunity._
 
-As seen above. a design opportunity was identified to enhance the emotional connection between international students and their parents.
+As seen above. a design opportunity was identified to enhance the emotional connection between international students and their parents. Another takeaway from the interviews was the differing values that users had, for example some users struggled to have any type of relationship with their parents, for various reasons. For the purposes of this project, we decided to limit the scope and focus on these subset of users (being international students and their parents)
+
+<p align="center"><img width="550" alt="Screenshot 2023-10-27 at 11 37 13 am" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/c01c21b5-0947-4073-b153-d4936d071c77"></p>
+
+_Figure 5: The subset of the users that our project will focus on, identified by their values - supplemented with the justification behind its inclusion._
+
+## Concept Modelling
+Using the pain points identified in the user interviews, we conducted concept modelling - taking each pain point and generating ideas on how to best approach solving that problem. This was so we could get an isolated view on each pain point and only take into consideration the factors that contribute to that pain point, instead of trying to jump into a solution that solves several problems at once.
+
+![CAAKE - Problems Identified](https://github.com/UQdeco3500/CAAKE/assets/110016922/98b88303-2132-4765-a117-85fb973a4735)
+_Figure 6: A map of all the pain points that our users identified, and our thoughts on how we could address each point. Note that the internet connection problem we deemed too difficult to accomodate for, which led to our scope focusing only on users with a good internet connection.
 
 ## Concept Ideation 
 To address the concerns that our users shared surrounding this design opportunity to enhance emotional connection, an initial idea was created to enhance current communication methods, 
