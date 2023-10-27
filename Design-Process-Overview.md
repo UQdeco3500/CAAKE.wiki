@@ -111,11 +111,17 @@ From this concept, we generated designs, and using those designs, implemented th
 > _Figure 12: A comparison of the conceptual design and the implementation of the design._
 
 ## Evaluation
-To evaluate our concept, we used scenario-based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. Feedback included small adjustments, but the overall takeaway was that our concept did indeed present our users with a method to emotionally connect.
+To evaluate our concept, we used scenario-based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. 
 
 <p align="center"><img width="550" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/e931afe9-7227-49b3-8033-599573cd017b"></p>
 
 > _Figure 13: A general plan for the evaluation._
+
+The key points taken from the results of evaluation are as follows:
+
+* Our system, which is a new form of communication and facilitates asynchronous communication can actually impact the synchronous communication of our intended users (their primary form of technology i.e. WeChat) by creating a prompt for conversations. This was a subsequent effect that we had hoped to create and was one of the motivations for innovating this device. It was surprising and reassuring that it had been successful in achieving this, especially considering that our initial idea involved enhancing the current synchronous technology through conversational prompts.
+* Users reflected upon how this was an innovative, immersive and tangible form of communication with their child/parents that will impact their connection through shared memories.
+* Users validated that the emotional connection between their child/parent could be strengthened through asynchronous communication/our device.
 
 # Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
