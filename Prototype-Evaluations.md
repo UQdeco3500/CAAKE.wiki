@@ -67,3 +67,7 @@ we don't need to start a topic to talk on purpose, I can saw the photos and talk
 - The recipient should be required to agree whether the holographic frame can play relevant photos and messages or not.
 - Whether the holographic frame can be equipped with sound, the sender selects the appropriate music for the photo and puts it together in the holographic frame, so that the receiver can feel more realistic (like just right there with you).
 - streaks feels like weak motivation. because they are my parents, we know we love each other anyway. Thus, the numbers on the plane become a countdown of days to return home.
+
+## Evaluation Analysis/Insights
+From the feedback we received, we were able to conclude that users from both parties (Parents and Children) are receptive to the concept of using our device to connect with their children. However, they pointed out several aspects of both the digital and physical prototype which are currently hindering them from the optimal, intended experience. These insights were invaluable as they revealed elements and factors that our team had not considered before. This reinforced just how important user testing is as it allows us to better understand the people who will actually be impacted by our device and they possess the perspective that we want to design for. 
+
