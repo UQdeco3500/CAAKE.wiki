@@ -4,6 +4,7 @@ This page contains information on the ethical risks and implications considered 
 _[Back To Home](https://github.com/UQdeco3500/CAAKE/wiki)_
 
 ## Situations we will be responsible for
+* Information about the product and application will be available online, public are able to access and contact us for inquiries through our contact platforms.
 * Ensuring that both parties consent to and know what data is being collected and what it is being used for. This can be done through initial disclaimers on the application as well as including a manual with the frame's packaging.
 * Sharing content outside of the users involved (breach of privacy)
   * To address this: We will ensure that the system notifies users if content is saved (via screenshot for example) to discourage saving content for sharing, as this conflicts with our intentions for the system. Another possible measure would be a requesting system. 
