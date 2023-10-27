@@ -1,13 +1,13 @@
-This page contains information on the prototypes generated throughout the project, designed to gather feedback on key interactions - multiple iterations of fidelity are included.
+This page contains information on the interim design mockups generated throughout the project - multiple iterations of fidelity are included.
 
-_[Back To Timeline of Work](https://github.com/UQdeco3500/CAAKE/wiki/Timeline-of-Work)_
+_[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Documentation-of-Work)_
 
-# Low Fidelity Prototypes
-Based off the requirements identified through user and desk research, prototypes were generated to help visualise conceptual ideas, as well as evaluate the effectiveness of certain interactions and how well they align with our project goals. No color has been used, so user can focus on evaluating the intention and the effectiveness of the features.
+# Low Fidelity Design
+Based off the requirements identified through user and desk research, designs were generated to help visualise conceptual ideas. No color has been used, so we can just focus on the intention and the details of the features.
 
-## Prototype One
+## Design One
 [PDF of LFP 1](files/Lo_Fi_Prototype.pdf "LFP PDF")
-The prototype consist of 4 main pages (Home, Calendar/Schedule, Box, and Chat)
+The design consist of 4 main pages (Home, Calendar/Schedule, Box, and Chat)
 
 ### Homepage
 In the homepage we are thinking of displaying the profile where they can edit their status and profile, some encouraging prompts and notifications, and displaying gifts received/collected.
@@ -38,8 +38,8 @@ This will contain the feature where the user can have a chat and contact the oth
 We allow the user to have a freedom to arrange their own meeting a discuss it with the other person. From the feedbacks we found out that emotions usually conveyed with in-person communication (body language for example) is missed in conventional communication. By focusing on video calls, it will overcome the body language barrier that they are not able to in any other form of communication such as messages and phone calls.
 
 
-# Medium Fidelity Prototypes
-## Prototype One
+# Medium Fidelity Designs
+## Design One
 [PDF of MFP 1](files/DECO3500_Prototype.pdf "MFP 1 PDF")
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f2706674-bf1e-4bd0-9f4a-91eddae610c3)
@@ -51,7 +51,7 @@ We allow the user to have a freedom to arrange their own meeting a discuss it wi
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f87d3ef4-f927-42f1-949d-a6ee4d63b2bb)
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f9224306-0707-44af-9038-b8002c487538)
 
-## Prototype Two
+## Design Two
 [PDF of MFP 2](files/Abis_prototype.pdf "MFP 2 PDF")
 This prototype consists of 3 main pages (Connect, My Box and Home)
 <img width="790" alt="image" src="https://github.com/UQdeco3500/CAAKE/assets/89570658/9c06fcd8-ceb2-4121-b150-8c129840be48">
