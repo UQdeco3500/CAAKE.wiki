@@ -53,7 +53,7 @@ We allow the user to have a freedom to arrange their own meeting a discuss it wi
 
 ## Design Two
 [PDF of MFP 2](files/Abis_prototype.pdf "MFP 2 PDF")
-This prototype consists of 3 main pages (Connect, My Box and Home)
+This design consists of 3 main pages (Connect, My Box and Home)
 <img width="790" alt="image" src="https://github.com/UQdeco3500/CAAKE/assets/89570658/9c06fcd8-ceb2-4121-b150-8c129840be48">
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f0d9c948-b070-4505-a74c-6b6e03ae482c)
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/fc1b1930-a4bc-44bd-8dea-1c9fdb5c76ea)
