@@ -6,7 +6,7 @@ _[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Docume
 Based off the requirements identified through user and desk research, designs were generated to help visualise conceptual ideas. No color has been used, so we can just focus on the intention and the details of the features.
 
 ## Design One
-[PDF of LFP 1](files/Lo_Fi_Prototype.pdf "LFP PDF")
+[PDF of Design 1](files/Lo_Fi_Prototype.pdf "LFP PDF")
 The design consist of 4 main pages (Home, Calendar/Schedule, Box, and Chat)
 
 ### Homepage
@@ -40,7 +40,7 @@ We allow the user to have a freedom to arrange their own meeting a discuss it wi
 
 # Medium Fidelity Designs
 ## Design One
-[PDF of MFP 1](files/DECO3500_Prototype.pdf "MFP 1 PDF")
+[PDF of Design 1](files/DECO3500_Prototype.pdf "MFP 1 PDF")
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f2706674-bf1e-4bd0-9f4a-91eddae610c3)
 
@@ -52,7 +52,7 @@ We allow the user to have a freedom to arrange their own meeting a discuss it wi
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f9224306-0707-44af-9038-b8002c487538)
 
 ## Design Two
-[PDF of MFP 2](files/Abis_prototype.pdf "MFP 2 PDF")
+[PDF of Design 2](files/Abis_prototype.pdf "MFP 2 PDF")
 This design consists of 3 main pages (Connect, My Box and Home)
 <img width="790" alt="image" src="https://github.com/UQdeco3500/CAAKE/assets/89570658/9c06fcd8-ceb2-4121-b150-8c129840be48">
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/f0d9c948-b070-4505-a74c-6b6e03ae482c)
