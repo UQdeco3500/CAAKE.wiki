@@ -41,7 +41,7 @@ _Figure 3: Domain research instance - research was conducted into an existing st
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/926488a1-c068-49f6-9087-d6c64aab1f8e)
 _Figure 4: Design opportunity, with links to user insights from the interviews to justify a particular aspect's inclusion as a design opportunity._
 
-As seen above. a design opportunity was identified to enhance the emotional connection between international students and their parents. Another takeaway from the interviews was the differing values that users had, for example some users struggled to have any type of relationship with their parents, for various reasons. For the purposes of this project, we decided to limit the scope and focus on these subset of users (being international students and their parents)
+As seen above, a design opportunity was identified to enhance the emotional connection between international students and their parents. Another takeaway from the interviews was the differing values that users had, for example some users struggled to have any type of relationship with their parents, for various reasons. For the purposes of this project, we decided to limit the scope and focus on these subset of users (being international students and their parents)
 
 <p align="center"><img width="550" alt="Screenshot 2023-10-27 at 11 37 13 am" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/c01c21b5-0947-4073-b153-d4936d071c77"></p>
 
@@ -68,7 +68,7 @@ To determine if asynchronous communication is a valid method to emotionally conn
 _Figure 8: A snippet of the testing plan for the interviews, which includes all the scenarios that we presented participants with, in various forms but in three main categories, seen above._
 
 ## Concept Iteration
-After determining that asynchronous communication is a valid method of improving emotional connection, we pivoted our concept to center our this idea of 'connectedness' and using asynchronous communication to design interactions that would be possible with synchronous communication. In combination with pain points mentioning the lack of tangibility and physical experience, our new concept was as follows:
+After determining that asynchronous communication is a valid method of improving emotional connection, we pivoted our concept to center around this idea of 'connectedness' and using asynchronous communication to design interactions that would be possible with synchronous communication. In combination with pain points mentioning the lack of tangibility and physical experience, our new concept was as follows:
 
 A physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
 
