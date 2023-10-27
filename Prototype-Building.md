@@ -99,6 +99,9 @@ Moreover, we are using the createStackNavigator function to create stacks for th
 Finally, to navigate from one screen to another, we are using navigation actions. For example, navigation.navigate('ScreenName') action within a screen's component to move to another screen.
 
 ### Styling
+![IMG_8689](https://github.com/UQdeco3500/CAAKE/assets/110016922/85a8a06f-eba4-46a6-abf8-4f2902cd9c45)
+
+![IMG_8695](https://github.com/UQdeco3500/CAAKE/assets/110016922/ab7e99b2-c791-4c58-89ce-9b55b7db21ec)
 
 # Physical
 
