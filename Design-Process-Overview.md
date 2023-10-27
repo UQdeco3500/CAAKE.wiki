@@ -94,16 +94,18 @@ A physical holographic frame designed to display each other's activities and inc
 ## Concept Designs
 From this concept, we generated designs, and using those designs, implemented the final design. The progression from design to implementation can be seen below:
 
-![CAAKE - From Design to Build - Digital Component_](https://github.com/UQdeco3500/CAAKE/assets/110016922/ff70dd5c-1a7d-44f5-a46d-6574e404bf12)
+<p align="center"><img width="550" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/ff70dd5c-1a7d-44f5-a46d-6574e404bf12"></p>
 
-![CAAKE - From Design to Build - Physical Component](https://github.com/UQdeco3500/CAAKE/assets/110016922/b011daea-48be-4c34-963d-af601f5751e4)
-_Figure 9: A comparison of the conceptual design and the implementation of the design._
+<p align="center"><img width="550" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/b011daea-48be-4c34-963d-af601f5751e4"></p>
+
+> _Figure 9: A comparison of the conceptual design and the implementation of the design._
 
 ## Evaluation
 To evaluate our concept, we used scenario-based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. Feedback included small adjustments, but the overall takeaway was that our concept did indeed present our users with a method to emotionally connect.
 
-![CAAKE - Evaluation Plan](https://github.com/UQdeco3500/CAAKE/assets/110016922/e931afe9-7227-49b3-8033-599573cd017b)
-_Figure 10: A general plan for the evaluation._
+<p align="center"><img width="550" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/e931afe9-7227-49b3-8033-599573cd017b"></p>
+
+> _Figure 10: A general plan for the evaluation._
 
 # Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
