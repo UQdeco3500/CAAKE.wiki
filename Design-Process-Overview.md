@@ -28,6 +28,7 @@ Our solution to this complex problem was to leverage asynchronous communication 
 This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
 
 # Process
+## Domain Exploration
 Once we identified the problem space that we wanted to in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications that could be relevant to our problem space) and user interviews (gathering information and insights about how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d)
@@ -38,6 +39,8 @@ _Figure 2: Design opportunity, with links to user insights from the interviews t
 
 As seen above. a design opportunity was identified to enhance the emotional connection between international students and their parents.
 
+## Concept Ideation 
+To address the concerns that our users shared surrounding this design opportunity to enhance emotional connection, an initial idea was created to enhance current communication methods, 
 
 # Contributions by members of CAAKE
 | Member | Domain Research | User Interviews | Concept Ideation & Brainstorming | Interim Design Mockups | Designing the Prototypes | Building the Prototypes | Evaluating the Prototypes |
