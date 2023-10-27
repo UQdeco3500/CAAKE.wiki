@@ -8,7 +8,7 @@ Download the PDF here: [CAAKE_Conference_Poster.pdf](https://github.com/UQdeco35
 _Figure 1: Conference Poster that encapsulates our entire project - Framilia._
 
 ## Promotional Material
-Given that our target audience includes people that live in different countries, we felt that it would be appropriate that the promotional material is of a format that can reach these people effectively - hence a social media presence, in the form of an Instagram page. The page includes information on the team, the concept, the problems this concept solves and the overall process to reach the final iteration of the prototype. Additionally, unlike physical promotional materials, this account and its contents can remain on the Instagram page for easy access should any be interested.
+With the use of an Instagram page, we are leveraging the popularity and spread that social media has on startup products.
 
 [Link to the Team Caake Instagram Page (@caake_uq)](https://www.instagram.com/caake_uq/?utm_source=ig_web_button_share_sheet&igshid=ODE2OTA4Y2Y1MQ==)
 
