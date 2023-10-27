@@ -71,3 +71,21 @@ we don't need to start a topic to talk on purpose, I can saw the photos and talk
 ## Evaluation Analysis/Insights
 From the feedback we received, we were able to conclude that users from both parties (Parents and Children) are receptive to the concept of using our device to connect with their children. However, they pointed out several aspects of both the digital and physical prototype which are currently hindering them from the optimal, intended experience. These insights were invaluable as they revealed elements and factors that our team had not considered before. This reinforced just how important user testing is as it allows us to better understand the people who will actually be impacted by our device and they possess the perspective that we want to design for. 
 
+We found the following insights:
+- Our system, which is a new form of communication and facilitates asynchronous communication can actually impact the synchronous communication of our intended users (their primary form of technology i.e. WeChat) by creating a prompt for conversations. This was a subsequent effect that we had hoped to create and was one of the motivations for innovating this device. It was surprising and reassuring that it had been successful in achieving this, especially considering that our initial idea involved enhancing the current synchronous technology through conversational prompts.
+- Users reflected upon how this was an innovative, immersive and tangible form of communication with their child/parents that will impact their connection through shared memories. 
+- Users validated that the emotional connection between their child/parent could be strengthened through asynchronous communication/our device. 
+
+This answered our overarching question for the evaluation:
+Does our proposed solution - Framilia (the Holo Frame/Accompanying app)- actually have a lasting impact on a user's perceived emotional connection with their loved one? 
+Users believe that this is possible through Framilia.
+
+As we have not fully implemented all the interactions and only the core ones (sending & displaying), we also received feedback on the expected interactions such as:
+- How would notification work?
+- How to send a single photo- is this possible?
+
+Due to time restrictions, we had to prioritise certain changes and were unable to include some of the suggestions due to being out of our scope. We concentrated on bettering the implemented interactions rather than introducing new ones.
+The changes we made:
+- Changed the 'streaks' to days left until they see one another again.
+- Improved the prototype to include stack navigation
+
