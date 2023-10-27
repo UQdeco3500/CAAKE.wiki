@@ -21,14 +21,15 @@ _Figure 2: A poster of the QR code that links to the CAAKE Instagram page, conta
 ## Digital - Supporting App
 > The supporting application was built through React Native and uses expo.
 This is the send page where users are able to pick the album and input a message to send/update the holographic frame.
+To run this, you will need to download zip(or clone), set up react-native, install expo, install dependencies, install expo go on your phone and then run 'npx expo start' on the terminal.
 > 
 <img width="200" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/ab7e99b2-c791-4c58-89ce-9b55b7db21ec">
 When the user presses on the photo (album cover) -> navigate to this page:
 <img width="200" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/85a8a06f-eba4-46a6-abf8-4f2902cd9c45">
-On this page, users can add images to an album (Camera or Upload from Gallery).
+On this page, users can add images to an album (Camera or Upload from Gallery) through the add(+) icon.
  
 ## Physical - Holographic Frame
-> The Holographic Frame was built through utilising youtube tutorials which explained the essential theory + equipment required for a functional holographic frame.
+> The Holographic Frame was built through utilising YouTube tutorials which explained the essential theory + equipment required for a functional holographic frame. Place a phone on top of the holder which cycles through images (works best with dark backgrounds). The Holo must be placed in a dark lighting setting.
 <img width="629" alt="Screenshot 2023-10-27 at 9 08 35 am" src="https://github.com/UQdeco3500/CAAKE/assets/110017386/c35b4539-4f1b-49f7-95b7-b740e15a4cd0">
 
 
