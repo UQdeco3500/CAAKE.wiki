@@ -8,7 +8,7 @@ Download the PDF here: [CAAKE_Conference_Poster.pdf](https://github.com/UQdeco35
 _Figure 1: Conference Poster that encapsulates our entire project - Framilia._
 
 ## Promotional Material
-With the use of an Instagram page, we are leveraging the popularity and spread that social media has on startup products.
+With the use of an Instagram page, we are using the popularity and influence that social media has on start-ups and businesses.
 
 [Link to the Team Caake Instagram Page (@caake_uq)](https://www.instagram.com/caake_uq/?utm_source=ig_web_button_share_sheet&igshid=ODE2OTA4Y2Y1MQ==)
 
@@ -22,36 +22,36 @@ _Figure 2: A poster of the QR code that links to the CAAKE Instagram page, conta
 
 # Summary
 ## Problem Space
-The problem space that our project explored was connecting people in long distance relationships. Specifically, the connection that we wanted to target was the relationship between international students and their parents. The design opportunity that was identfied from conducting user research was an opportunity to enhance the emotional connection between international students and their parents.
+The problem space that our project explored was connecting people in long-distance relationships. Specifically, the connection that we wanted to target was the relationship between international students and their parents. The design opportunity that was identified from conducting user research was an opportunity to enhance the emotional connection between international students and their parents.
 
 ## Solution 
-Our solution to this complex problem was to leverage asynchronous communication to create a meaningful interaction between our users, thus strengthening their emotional connection. Our concept - the **Framilia** - achieves this by displaying images that are sent by users, and by employing the use of holographic technology, introduces a more tanglible interaction and immersive experience. It is a physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
+Our solution to this complex problem was to leverage asynchronous communication to create a meaningful interaction between our users, thus strengthening their emotional connection. Our concept - the **Framilia** - achieves this by displaying images that are sent by users, and by employing the use of holographic technology, introduces a more tangible interaction and immersive experience. It is a physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
 
-This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy is respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
+This physical device has an accompanying mobile application, which allows users the agency over what to send - via a message and images or videos. This is to ensure that personal boundaries and privacy are respected as we found that while parents want to feel more involved in their children's lives, the students hold the value of not feeling intruded upon. Therefore, they are able to control the content that they share with the other party.
 
 # Process
 _The following images are taken from our team Miro board, which can be found here: https://miro.com/app/board/uXjVMq36nQ8=/?share_link_id=807156565600_
 
 ## Domain Exploration
-Once we identified the problem space that we wanted to in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications that could be relevant to our problem space) and user interviews (gathering information and insights about how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
+Once we identified the problem space that we wanted to work in, we began by conducting research into the domain in two different ways - desk research (analysing papers and identifying implications) and user interviews (on how our users interact with current solutions and their suggestions on how to improve current technology). This research is important in determining the design opportunity and how current technology is used within the space, and parts of this research can be seen below:
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/bf855135-20a8-49d9-a3a7-14a110e8838d)
-_Figure 3: Domain research instance - research was conducted into an existing study around long distance relationships, and using aesthetic nostalgic design to communicate emotions._
+_Figure 3: Domain research instance - research was conducted into an existing study around long-distance relationships, and using aesthetic nostalgic design to communicate emotions._
 
 ![image](https://github.com/UQdeco3500/CAAKE/assets/110016922/926488a1-c068-49f6-9087-d6c64aab1f8e)
 _Figure 4: Design opportunity, with links to user insights from the interviews to justify a particular aspect's inclusion as a design opportunity._
 
-As seen above, a design opportunity was identified to enhance the emotional connection between international students and their parents. Another takeaway from the interviews was the differing values that users had, for example some users struggled to have any type of relationship with their parents, for various reasons. For the purposes of this project, we decided to limit the scope and focus on these subset of users (being international students and their parents)
+As seen above, a design opportunity was identified to enhance the emotional connection between international students and their parents. Another takeaway from the interviews was the differing values that users had, for example, some users struggled to have any type of relationship with their parents, for various reasons. For the purposes of this project, we decided to limit the scope and focus on this subset of users (international students and their parents)
 
 <p align="center"><img width="550" alt="Screenshot 2023-10-27 at 11 37 13 am" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/c01c21b5-0947-4073-b153-d4936d071c77"></p>
 
 _Figure 5: The subset of the users that our project will focus on, identified by their values - supplemented with the justification behind its inclusion._
 
 ## Concept Modelling
-Using the pain points identified in the user interviews, we conducted concept modelling - this was so we could get an isolated view on each pain point and only take into consideration the factors that contribute to that pain point, instead of trying to jump into a solution that solves several problems at once.
+Using the pain points identified in the user interviews, we conducted conceptual modelling - this was so we could get an isolated view on each pain point and only take into consideration the factors that contribute to it, instead of trying to jump into a solution that solves several problems at once.
 
 ![CAAKE - Problems Identified](https://github.com/UQdeco3500/CAAKE/assets/110016922/98b88303-2132-4765-a117-85fb973a4735)
-_Figure 6: A map of all the pain points that our users identified, and our thoughts on how we could address each point. Note that the internet connection problem we deemed too difficult to accomodate for, which led to our scope focusing only on users with a good internet connection._
+_Figure 6: A map of all the pain points that our users identified, and our thoughts on how we could address each point. Note that the internet connection problem was deemed too difficult to accommodate for, which led to our scope focusing only on users with a good internet connection._
 
 ## Concept Ideation 
 To address the concerns that our users shared surrounding this design opportunity to enhance emotional connection, an initial idea was created to enhance current communication methods: 
@@ -62,13 +62,13 @@ A digital box that contained images collected over time and acted as a conversat
 _Figure 7: One of the design mockups to visualise the design, including annotations describing its features._
 
 ## Scenario Based Interviews
-To determine if asynchronous communication is a valid method to emotionally connect users, we conducted scenario based interviews. The process for this was to provide users with various scenarios of asynchronous communication methods, and ask how they would feel and whether they could improve their emotional connection using these methods. We learnt from these interviews that asynchronous communication _can_ impact emotional connection, and also impact how users interact synchronously, which were important insights moving forward towards a solution.
+To determine if asynchronous communication is a valid method to emotionally connect users, we conducted scenario-based interviews. The process for this was to provide users with various scenarios of asynchronous communication methods. We then asked how they would feel and whether they could improve their emotional connection using these methods. We learnt from these interviews that asynchronous communication _can_ impact emotional connection, and also impact how users interact synchronously, which were important insights moving forward towards a solution.
 
 ![CAAKE - Snippet of Scenario Based Interviews](https://github.com/UQdeco3500/CAAKE/assets/110016922/5b23c864-b198-4232-a0a8-1b5e30ffdee1)
 _Figure 8: A snippet of the testing plan for the interviews, which includes all the scenarios that we presented participants with, in various forms but in three main categories, seen above._
 
 ## Concept Iteration
-After determining that asynchronous communication is a valid method of improving emotional connection, we pivoted our concept to center around this idea of 'connectedness' and using asynchronous communication to design interactions that would be possible with synchronous communication. In combination with pain points mentioning the lack of tangibility and physical experience, our new concept was as follows:
+After determining that asynchronous communication is a valid method of improving emotional connection, we pivoted our concept to centre around this idea of 'connectedness' and using asynchronous communication to design interactions that would be possible with synchronous communication. In combination with pain points mentioning the lack of tangibility and physical experience, our new concept was as follows:
 
 A physical holographic frame designed to display each other's activities and increase awareness of each other. The frame gives users an opportunity to socially interact with each other in a more tangible and asynchronous manner.
 
@@ -81,7 +81,7 @@ From this concept, we generated designs, and using those designs, implemented th
 _Figure 9: A comparison of the conceptual design and the implementation of the design._
 
 ## Evaluation
-To evaluate our concept, we used scenario based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. Feedback included small adjustments, but the overall takeaway was that our concept did indeed present our users with a method to emotionally connect.
+To evaluate our concept, we used scenario-based principles once again, and the purpose of this evaluation was to determine if our concept was effective in emotionally connecting our users. Feedback included small adjustments, but the overall takeaway was that our concept did indeed present our users with a method to emotionally connect.
 
 ![CAAKE - Evaluation Plan](https://github.com/UQdeco3500/CAAKE/assets/110016922/e931afe9-7227-49b3-8033-599573cd017b)
 _Figure 10: A general plan for the evaluation._
