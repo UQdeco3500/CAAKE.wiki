@@ -23,7 +23,7 @@ This is the send page where users are able to pick the album and input a message
 <img width="300" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/ab7e99b2-c791-4c58-89ce-9b55b7db21ec">
 When the user presses on the photo (album cover) -> navigate to this page:
 <img width="300" src="https://github.com/UQdeco3500/CAAKE/assets/110016922/85a8a06f-eba4-46a6-abf8-4f2902cd9c45">
-> 
+> On this page, users can add images to an album (Camera or Upload from Gallery). 
 
 # Summary
 ## Problem Space
