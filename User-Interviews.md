@@ -332,6 +332,7 @@ _[Back To Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Docume
 10. If we are able to meet anytime anywhere when we wanted to would be a great technology to have (probably not possible)
 
 ## Analysis
+Below are some of the implications and common pain points that were shared from the results of the user interviews.
 * facilitate more meaningful & intentional meetings + connection -> scheduling
 * many struggle with clashing (time difference) schedules when calling each other, more specifically unplanned calls/interactions -> limiting users' access based on the time/day --- users have to access at the same time to use it, scheduling/planning aspect -- where users have to agree on a set time/date to interact and A band that indicates availability status of users.
 * many struggle with a bad internet connection, however, it is difficult to fix, will assume users have good internet connection (outside of scope).
