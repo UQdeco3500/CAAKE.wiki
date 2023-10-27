@@ -32,7 +32,7 @@ Raw data: Something that can help me feel satisfied when calling them, not just 
 
 Raw data: feeling of powerlessness due to the screen " image and senses are not enough" ->Providing more perspective than just the one-way screen.
 
-## Narrow the Target Audience
+# Narrow the Target Audience
 After learning more about the values and the types of users within the target audience of international students and their parents, we identified some key values that our target audience have, whilst identifying ones that we want to target (in other words, if they don't have these values, we don't intend to design for them).
 
 International university students and their parents but..
@@ -42,8 +42,8 @@ International university students and their parents but..
 -always get busy with their university life.
 -value their independence.
 
-## Conceptual Modelling
-Using the pain points identified from the interviews and the insights from the desk research, we discussed ways to address each pain point (in isolation). It was important to think about the best way to address each pain point, instead of jumping ahead and thinking about a solution that can solve as many problems as possible. Find below 
+# Conceptual Modelling
+Using the pain points identified from the interviews and the insights from the desk research, we discussed ways to address each pain point (in isolation). It was important to think about the best way to address each pain point, instead of jumping ahead and thinking about a solution that can solve as many problems as possible. Find below a list of problems that we identified, and possible ways to address those problems:
 
 * facilitate more meaningful & intentional meetings + connection -> scheduling
 * many struggle with clashing (time difference) schedules when calling each other, more specifically unplanned calls/interactions -> limiting users' access based on the time/day --- users have to access at the same time to use it, scheduling/planning aspect -- where users have to agree on a set time/date to interact and A band that indicates availability status of users.
@@ -54,7 +54,12 @@ Using the pain points identified from the interviews and the insights from the d
 * desire for a more physical, tangible experience -> physical artifacts/potential wearables, furniture (lamp, smart tv etc.), focus on physical senses (touch, smell, hear, feel, taste).
 
 # Concept Iteration One
-Our initial research and interviews gathered lots of interesting information, but after our conceptual modelling process we chose to focus on a solution that would enhance the emotional connection bewteen international students and their parents, and set out to design a more meaningful way for these people to communicate and interact with each other. Conceptual mockups using Figma were created to visualise our concept. **link to prototyping AND EXPLAIN CONCEPT HERE**
+Our initial research and interviews gathered lots of interesting information, but after our conceptual modelling process we chose to focus on a solution that would enhance the emotional connection bewteen international students and their parents, and set out to design a more meaningful way for these people to communicate and interact with each other. 
+
+## Concept 
+A memory sharing application with the purpose of fostering a deeper connection and encouraging international students to communicate and connect with their parents would live abroad. The application collects user-inputted images/artefacts and collates them in a 'box' over a period of time. At a pre-determined time, users would call and use these boxes to share their experiences from the last time they talked. Users may be prompted to include a particular experience in the box, or create a certain artefact
+
+Conceptual mockups using Figma were created to visualise this concept, which can be found on the [Interim Design Mockups wiki page.](https://github.com/UQdeco3500/CAAKE/wiki/Interim-Design-Mockups).
 
 # Asynchronous Communication Scenario Based Interviews
 We wanted to explore the effectiveness of asynchronous communication, and whether that could be a viable method of connecting, so the purpose of this next round of interviews with our users was to find out if they can connect emotionally through asynchronous communication, and in what forms.
