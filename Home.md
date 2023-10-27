@@ -3,7 +3,7 @@
 ## [Design Process Overview](https://github.com/UQdeco3500/CAAKE/wiki/Design-Process-Overview)
 This page contains a synthesis of all the design work carried out to complete this project. This includes promotional material, links to the prototype, and an overall summary of the process to produce it.
 
-## [Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Documenation-of-Work)
+## [Documentation of Work](https://github.com/UQdeco3500/CAAKE/wiki/Documentation-of-Work)
 This page contains a directory to all work completed towards the project.
 
 ## [Ethical Considerations](https://github.com/UQdeco3500/CAAKE/wiki/Ethical-Considerations)
